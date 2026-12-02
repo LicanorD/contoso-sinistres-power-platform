@@ -1,0 +1,44 @@
+- adx_adddescription: false
+  adx_attributelogicalname: training_visibleparlassure
+  adx_descriptionposition: 100000000
+  adx_entityform: 77cae833-44ee-f111-84ea-00224838d660
+  adx_entityformforcreate: 77cae833-44ee-f111-84ea-00224838d660
+  adx_entityformmetadataid: 337bc66c-44ee-f111-84ea-00224838d660
+  adx_fieldisrequired: false
+  adx_ignoredefaultvalue: false
+  adx_name: Echange - Assuré training_visibleparlassure
+  adx_onsavetype: 100000000
+  adx_onsavevalue: true
+  adx_randomizeoptionsetvalues: false
+  adx_setvalueonsave: true
+  adx_type: 100000000
+  adx_useattributedescriptionproperty: true
+- adx_adddescription: false
+  adx_attributelogicalname: training_auteur
+  adx_descriptionposition: 100000000
+  adx_entityform: 77cae833-44ee-f111-84ea-00224838d660
+  adx_entityformforcreate: 77cae833-44ee-f111-84ea-00224838d660
+  adx_entityformmetadataid: 73493250-44ee-f111-84ea-00224838d660
+  adx_fieldisrequired: false
+  adx_ignoredefaultvalue: false
+  adx_name: Echange - Assuré training_auteur
+  adx_onsavetype: 100000000
+  adx_onsavevalue: Assuré
+  adx_randomizeoptionsetvalues: false
+  adx_setvalueonsave: true
+  adx_type: 100000000
+  adx_useattributedescriptionproperty: true
+- adx_adddescription: false
+  adx_attributelogicalname: training_date
+  adx_descriptionposition: 100000000
+  adx_entityform: 77cae833-44ee-f111-84ea-00224838d660
+  adx_entityformforcreate: 77cae833-44ee-f111-84ea-00224838d660
+  adx_entityformmetadataid: c6181a5f-44ee-f111-84ea-00224838d660
+  adx_fieldisrequired: false
+  adx_ignoredefaultvalue: false
+  adx_name: Echange - Assuré training_date
+  adx_onsavetype: 100000001
+  adx_randomizeoptionsetvalues: false
+  adx_setvalueonsave: true
+  adx_type: 100000000
+  adx_useattributedescriptionproperty: true

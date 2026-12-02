@@ -1,0 +1,29 @@
+adx_associatecurrentportaluser: true
+adx_attachfilelabel: ''
+adx_attachfilemaxsize: 
+adx_attachfilestoragelocation: 756150000
+adx_captcharequired: false
+adx_containername: ''
+adx_entityformid: af883b2d-7830-457c-b144-3b405ef457c0
+adx_entityname: training_sinistre
+adx_entitypermissionsenabled: true
+adx_formname: Sinistre – Déclaration portail
+adx_geolocation_maptype: 756150000
+adx_hideformonsuccess: false
+adx_maximumnooffiles: 5
+adx_mode: 100000000
+adx_name: Sinistre – Déclaration portail
+adx_onsuccess: 756150000
+adx_recordidquerystringparametername: 
+adx_redirecturl: 
+adx_redirectwebpage: 
+adx_showcaptchaforauthenticatedusers: false
+adx_storageaccountname: ''
+adx_successmessage: >-
+  [
+    {
+      "LCID": 1036,
+      "Value": "Votre déclaration a bien été enregistrée. Un gestionnaire va l'examiner."
+    }
+  ]
+adx_targetentityportaluserlookupattribute: training_assurecontact

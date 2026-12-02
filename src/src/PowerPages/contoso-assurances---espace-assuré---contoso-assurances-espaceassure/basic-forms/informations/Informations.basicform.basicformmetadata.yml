@@ -1,0 +1,620 @@
+- adx_adddescription: false
+  adx_descriptionposition: 100000000
+  adx_entityform: 0175a71d-66a0-43ba-8888-abc49d66586d
+  adx_entityformforcreate: 0175a71d-66a0-43ba-8888-abc49d66586d
+  adx_entityformmetadataid: 3d8fa69f-3dee-f111-84ea-00224838d660
+  adx_fieldisrequired: false
+  adx_ignoredefaultvalue: false
+  adx_name: Informations Subgrid_new_1
+  adx_randomizeoptionsetvalues: false
+  adx_setvalueonsave: false
+  adx_subgrid_name: Subgrid_new_1
+  adx_subgrid_settings: >-
+    {
+      "Type": "CrmEntityFormView-GridMetadata",
+      "ViewFormats": [],
+      "ViewActions": [
+        {
+          "Type": "CrmEntityFormView-CreateAction",
+          "SuccessMessage": [
+            {
+              "Type": "LanguageResources",
+              "LCID": 1036,
+              "Value": "L’enregistrement a été sauvegardé."
+            }
+          ],
+          "TargetType": 0,
+          "OnComplete": 0,
+          "RedirectWebpageId": "",
+          "RedirectUrl": "",
+          "EntityFormId": "77cae833-44ee-f111-84ea-00224838d660",
+          "ShowModal": 0,
+          "Confirmation": [
+            {
+              "Type": "LanguageResources",
+              "LCID": 1036,
+              "Value": ""
+            }
+          ],
+          "ButtonLabel": [
+            {
+              "Type": "LanguageResources",
+              "LCID": 1036,
+              "Value": "Ecrire à mon conseiller"
+            }
+          ],
+          "ButtonTooltip": [
+            {
+              "Type": "LanguageResources",
+              "LCID": 1036,
+              "Value": ""
+            }
+          ],
+          "ActionIndex": 0,
+          "FilterCriteria": ""
+        }
+      ],
+      "ExtendedViewActions": [],
+      "ItemActions": [],
+      "ExtendedItemActions": [],
+      "ColumnOverrides": [],
+      "LoadingMessage": [
+        {
+          "Type": "LanguageResources",
+          "LCID": 1036,
+          "Value": ""
+        }
+      ],
+      "ErrorMessage": [
+        {
+          "Type": "LanguageResources",
+          "LCID": 1036,
+          "Value": ""
+        }
+      ],
+      "AccessDeniedMessage": [
+        {
+          "Type": "LanguageResources",
+          "LCID": 1036,
+          "Value": ""
+        }
+      ],
+      "EmptyMessage": [
+        {
+          "Type": "LanguageResources",
+          "LCID": 1036,
+          "Value": ""
+        }
+      ],
+      "DetailsFormDialog": {
+        "Type": "CrmEntityFormView-DetailsFormModal",
+        "LoadingMessage": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 1,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "EditFormDialog": {
+        "Type": "CrmEntityFormView-EditFormModal",
+        "LoadingMessage": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 1,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "CreateRelatedRecordDialog": {
+        "Type": "CreateRelatedRecordModal",
+        "LoadingMessage": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 1,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "CreateFormDialog": {
+        "Type": "CrmEntityFormView-CreateFormModal",
+        "LoadingMessage": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 1,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "DeleteDialog": {
+        "Type": "CrmEntityFormView-GridDeleteModal",
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 0,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "WorkflowDialog": {
+        "Type": "WorkflowModal",
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 0,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "ErrorDialog": {
+        "Type": "CrmEntityFormView-ErrorModal",
+        "Body": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 0,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "CssClass": "",
+      "GridCssClass": "table-striped",
+      "GridColumnWidthStyle": 1,
+      "LookupDialog": {
+        "Type": "CrmEntityFormView-LookupModal",
+        "SelectRecordsTitle": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DefaultErrorMessage": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "GridSettings": {
+          "Type": "CrmEntityFormView-GridOptions",
+          "LoadingMessage": [
+            {
+              "Type": "LanguageResources",
+              "LCID": 1036,
+              "Value": ""
+            }
+          ],
+          "ErrorMessage": [
+            {
+              "Type": "LanguageResources",
+              "LCID": 1036,
+              "Value": ""
+            }
+          ],
+          "AccessDeniedMessage": [
+            {
+              "Type": "LanguageResources",
+              "LCID": 1036,
+              "Value": ""
+            }
+          ],
+          "EmptyMessage": [
+            {
+              "Type": "LanguageResources",
+              "LCID": 1036,
+              "Value": ""
+            }
+          ],
+          "CssClass": "",
+          "GridCssClass": ""
+        },
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 0,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "DisassociateDialog": {
+        "Type": "DisassociateModal",
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 0,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "ActivateDialog": {
+        "Type": "ActivateModal",
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 0,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "DeactivateDialog": {
+        "Type": "DeactivateModal",
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 0,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      },
+      "GetDirectionsDialog": {
+        "Type": "GetDirectionsModal",
+        "Title": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "PrimaryButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "CloseButtonText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "DismissButtonSrText": [
+          {
+            "Type": "LanguageResources",
+            "LCID": 1036,
+            "Value": ""
+          }
+        ],
+        "Size": 1,
+        "CssClass": "",
+        "TitleCssClass": "",
+        "PrimaryButtonCssClass": "",
+        "CloseButtonCssClass": ""
+      }
+    }
+  adx_type: 100000003
+  adx_useattributedescriptionproperty: true
+- adx_entityform: 0175a71d-66a0-43ba-8888-abc49d66586d
+  adx_entityformmetadataid: 8f54809f-e67f-4dc4-9116-7fa4822579a0
+  adx_label: >-
+    [
+      {
+        "LCID": 1036,
+        "Value": "Echanges"
+      }
+    ]
+  adx_name: Informations Echanges
+  adx_sectionname: Echanges
+  adx_type: 100000001

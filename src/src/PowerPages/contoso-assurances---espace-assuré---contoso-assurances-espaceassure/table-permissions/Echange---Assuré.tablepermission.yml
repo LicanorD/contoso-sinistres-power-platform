@@ -1,0 +1,16 @@
+adx_accountrelationship: 
+adx_append: true
+adx_appendto: false
+adx_contactrelationship: training_Echange_Contact_Contact
+adx_create: true
+adx_delete: false
+adx_entitylogicalname: training_echange
+adx_entityname: Echange - Assuré
+adx_entitypermission_webrole:
+- c4b44252-0fe4-f111-84e8-6045bd1ace1d
+adx_entitypermissionid: 3729c86e-8deb-437c-9bc4-4a321dd73839
+adx_parententitypermission: 
+adx_parentrelationship: 
+adx_read: true
+adx_scope: 756150001
+adx_write: false
