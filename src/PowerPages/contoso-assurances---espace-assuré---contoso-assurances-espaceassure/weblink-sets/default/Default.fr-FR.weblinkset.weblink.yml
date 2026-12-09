@@ -8,6 +8,18 @@
   adx_robotsfollowlink: true
   adx_weblinkid: 0c07582b-7f39-72ca-62d6-55919cf05d25
   adx_weblinksetid: b6824b4f-6a01-4f99-aa4a-35c121802dd1
+- adx_displayimageonly: false
+  adx_displayorder: 6
+  adx_displaypagechildlinks: false
+  adx_name: Ecrire à mon gestionnaire-deleted
+  adx_openinnewwindow: false
+  adx_pageid: f8a47c99-3d0b-0af2-01c5-89f9fbf4e749
+  adx_publishingstateid: 804b4223-fd5d-4791-9058-d62f63de8ff3
+  adx_robotsfollowlink: true
+  adx_weblinkid: 21033f7b-6544-a3ee-c92d-4d137b0a40c7
+  adx_weblinksetid: b6824b4f-6a01-4f99-aa4a-35c121802dd1
+  statecode: 1
+  statuscode: 2
 - adx_description: ''
   adx_disablepagevalidation: false
   adx_displayimageonly: false
@@ -40,3 +52,15 @@
   adx_robotsfollowlink: true
   adx_weblinkid: 4b7d3d9e-0a27-af8e-c026-a8918c0b74bf
   adx_weblinksetid: b6824b4f-6a01-4f99-aa4a-35c121802dd1
+- adx_displayimageonly: false
+  adx_displayorder: 5
+  adx_displaypagechildlinks: false
+  adx_name: Détail Sinistre
+  adx_openinnewwindow: false
+  adx_pageid: 2b0823ef-cde3-cef4-d8bd-ef7ae51a6391
+  adx_publishingstateid: 804b4223-fd5d-4791-9058-d62f63de8ff3
+  adx_robotsfollowlink: true
+  adx_weblinkid: 928f8422-4701-4e61-cd9a-9ece8cddd56d
+  adx_weblinksetid: b6824b4f-6a01-4f99-aa4a-35c121802dd1
+  statecode: 1
+  statuscode: 2

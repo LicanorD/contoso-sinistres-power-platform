@@ -1,3 +1,10 @@
+- adx_name: Restrict Read on Ecrire à mon gestionnaire
+  adx_right: 2
+  adx_scope: 1
+  adx_webpageaccesscontrolrule_webrole:
+  - c4b44252-0fe4-f111-84e8-6045bd1ace1d
+  adx_webpageaccesscontrolruleid: 41181181-5922-10f3-865a-d9163c0d03d1
+  adx_webpageid: f8a47c99-3d0b-0af2-01c5-89f9fbf4e749
 - adx_name: Restrict Read on Mes Contrats
   adx_right: 2
   adx_scope: 1
@@ -28,3 +35,10 @@
   - c4b44252-0fe4-f111-84e8-6045bd1ace1d
   adx_webpageaccesscontrolruleid: bfb39d85-ebd6-c966-2993-af8ee527ebda
   adx_webpageid: d6e69b8d-f499-03b9-7582-4e3e702f891c
+- adx_name: Restrict Read on Détail Sinistre
+  adx_right: 2
+  adx_scope: 1
+  adx_webpageaccesscontrolrule_webrole:
+  - c4b44252-0fe4-f111-84e8-6045bd1ace1d
+  adx_webpageaccesscontrolruleid: fec68062-e8e3-d3a8-2b95-3122b2bf30cc
+  adx_webpageid: 2b0823ef-cde3-cef4-d8bd-ef7ae51a6391

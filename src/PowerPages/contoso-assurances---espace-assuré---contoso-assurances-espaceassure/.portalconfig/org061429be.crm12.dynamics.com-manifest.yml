@@ -44,14 +44,51 @@ adx_contentsnippet:
   CheckSum: 6596f4419a34c851bdc29fece707a5f4497c82d8b48deb5eb94f388185901651
   IsDeleted: false
 adx_entityform:
+- RecordId: 0175a71d-66a0-43ba-8888-abc49d66586d
+  DisplayName: Informations
+  CheckSum: aa2ffe8fda3d4486b7408ad7bbe74cdc30c0ba3484df841ffc23be9d7c8aded9
+  IsDeleted: false
 - RecordId: 0dfab1b8-52b3-4e6d-ab24-cbbb540cdd76
   DisplayName: Copilot Déclaration de Sinistre 448f
-  CheckSum: ac8d38f918fff94a79be32892e0ec5fc35863c1f63e5e410b23cc3b2cea18df7
+  CheckSum: 08df4bc24266f8f85794bf61b36d9b73b8c1b1ab145eb2bf866614ffff045ec0
+  IsDeleted: false
+- RecordId: 77cae833-44ee-f111-84ea-00224838d660
+  DisplayName: Echange - Assuré
+  CheckSum: 1a21026eafaf6a82bc4e160f62dc55b4fbcb1353414ca87f5ac1f4519d787915
+  IsDeleted: false
+- RecordId: af883b2d-7830-457c-b144-3b405ef457c0
+  DisplayName: Sinistre – Déclaration portail
+  CheckSum: 4ded2f169b0f0b51c4c2f0cf9893bed9b84d8a750bb91aad37b225989c49581a
+  IsDeleted: false
+adx_entityformmetadata:
+- RecordId: 337bc66c-44ee-f111-84ea-00224838d660
+  DisplayName: Echange - Assuré training_visibleparlassure
+  CheckSum: 81ca5e64bb2b62f36ecafa0ed76351f6c3fa299440128a11b5a699a73c3bee74
+  IsDeleted: false
+- RecordId: 3d8fa69f-3dee-f111-84ea-00224838d660
+  DisplayName: Informations Subgrid_new_1
+  CheckSum: 8082365c8e75f046a98ed16cb62ca5e4d7c57586fbec491199161dd349ffad0b
+  IsDeleted: false
+- RecordId: 73493250-44ee-f111-84ea-00224838d660
+  DisplayName: Echange - Assuré training_auteur
+  CheckSum: f3ecaca6c38a0baac22fa13d64b629bb12af44b6cb9e6ac91cf72ba2267cb1b8
+  IsDeleted: false
+- RecordId: 8f54809f-e67f-4dc4-9116-7fa4822579a0
+  DisplayName: Informations Echanges
+  CheckSum: 4d21bd44ced780ffa05280031294fb3a0143b9733d369d96dd6ee31f506c0020
+  IsDeleted: false
+- RecordId: c6181a5f-44ee-f111-84ea-00224838d660
+  DisplayName: Echange - Assuré training_date
+  CheckSum: 7d8673bd5048b424a609f042ae59dc900f3f92fb502154564e893750357409b9
   IsDeleted: false
 adx_entitylist:
 - RecordId: 78053b9a-6fc2-4e89-b9a6-78ae5fb5b1d6
   DisplayName: Contrats actifs
   CheckSum: a354953af901fd598bd9d1af4a2d1eafde666fa52e6b381cc0dee3869f08232e
+  IsDeleted: false
+- RecordId: e4c8d7d1-771e-4e55-ad68-1e1c5fda7cf6
+  DisplayName: Mes sinistres
+  CheckSum: d89d8ea2072a4f91a66ace6afaf9fd750dd32f5fb693777679666223341405d2
   IsDeleted: false
 adx_entitypermission:
 - RecordId: 10ac3a66-f70c-4ed5-a303-4f178d529153
@@ -65,6 +102,14 @@ adx_entitypermission:
 - RecordId: 2ed676da-c319-408e-835a-44aebc51134b
   DisplayName: Assuré – Échanges
   CheckSum: 5c72a4e6d7f2f28d2b620bb78282b8be0278c4e207b88bdf0f442e63dea9c60b
+  IsDeleted: false
+- RecordId: 3729c86e-8deb-437c-9bc4-4a321dd73839
+  DisplayName: Echange - Assuré
+  CheckSum: f0f0f1088915a47e13a1c57eba2093147bc748b98cc4813bd40b473861584c67
+  IsDeleted: false
+- RecordId: ca24b6cd-878d-4bea-a3ca-cbfbf82a3373
+  DisplayName: Autorisation Echanges Assuré
+  CheckSum: 6216ee8560aeb024423046fce827413c3abaf5ea49a14b2d27f4150f71fed91b
   IsDeleted: false
 - RecordId: eb585d79-9303-4042-83d1-20899505510b
   DisplayName: Assuré – Types de sinistre
@@ -82,6 +127,14 @@ adx_entitypermission_webrole:
 - RecordId: c4b44252-0fe4-f111-84e8-6045bd1ace1d
   DisplayName: $RELATIONSHIP$adx_entitypermission:2ed676da-c319-408e-835a-44aebc51134b:adx_webrole
   CheckSum: 5084cfd8511595e89d9b5ebf33ec8a37b39cc66c4e09671688f21251fe4af671
+  IsDeleted: false
+- RecordId: c4b44252-0fe4-f111-84e8-6045bd1ace1d
+  DisplayName: $RELATIONSHIP$adx_entitypermission:3729c86e-8deb-437c-9bc4-4a321dd73839:adx_webrole
+  CheckSum: 1563f7b39fc9cd94805742435bd42f2cf52118e4d77f3ac405a9f049e04265dc
+  IsDeleted: false
+- RecordId: c4b44252-0fe4-f111-84e8-6045bd1ace1d
+  DisplayName: $RELATIONSHIP$adx_entitypermission:ca24b6cd-878d-4bea-a3ca-cbfbf82a3373:adx_webrole
+  CheckSum: fb3f6892596347fe3b372430ba2b6bec1dd532f4f04e00b94bddc2023b0ef211
   IsDeleted: false
 - RecordId: c4b44252-0fe4-f111-84e8-6045bd1ace1d
   DisplayName: $RELATIONSHIP$adx_entitypermission:eb585d79-9303-4042-83d1-20899505510b:adx_webrole
@@ -369,6 +422,14 @@ adx_sitesetting:
   CheckSum: a687c59d011d6719d0a61520a0a9d015013ebcc7b34ad1e2d9e6220313eaa39b
   IsDeleted: false
 adx_webfile:
+- RecordId: 080be747-374b-491b-8f2c-9b373340ae30
+  DisplayName: Sinistre-4.jpg
+  CheckSum: 91fdd2ec5cade49e32400d7e91170793a7545f8610129f9300e9edbc075a41ae
+  IsDeleted: false
+- RecordId: 192a7460-9d40-404a-b374-5d1a03bbd458
+  DisplayName: Sinistre-5.jpg
+  CheckSum: 0515285c996d1fd6a96c261bebd5d9d4173e1b008f65392e6221050b3ab647d2
+  IsDeleted: false
 - RecordId: 1a30f647-719b-4ea4-84d7-a1653567ac95
   DisplayName: Sinistre.jpg
   CheckSum: 934985797cc9a0fae1faabf74e830e739c77fa1e1450fb380101676776ab2566
@@ -376,6 +437,14 @@ adx_webfile:
 - RecordId: 2f6874b7-9696-03ac-cabc-7aaeb5d81db8
   DisplayName: GREY (1)
   CheckSum: 18e10cfff590320d692da0a0fb3bea842d59114fc82734f55b6f723b7182cdc5
+  IsDeleted: false
+- RecordId: 331e5be9-5624-4023-a6a5-213c4fa9956d
+  DisplayName: Sinistre-2.jpg
+  CheckSum: bada676e51014912029521862b1574b678890ada5b52f9a74490e309b353a3c3
+  IsDeleted: false
+- RecordId: 36bfc463-24bf-4753-bcb5-04ed80e3c1d0
+  DisplayName: Sinistre.jpg
+  CheckSum: 93832ffb4566f50a6e89b3533908e8327dce2cd04d8c1074e36258a3a13423af
   IsDeleted: false
 - RecordId: 37f18e24-b0f0-4a27-a52b-06ad55caadf5
   DisplayName: Cat-PC.png
@@ -385,6 +454,10 @@ adx_webfile:
   DisplayName: theme.css
   CheckSum: 3b79b2fb5631b23b2108904c1328c96ebe32c14114165f77352bbf4ba3341164
   IsDeleted: false
+- RecordId: 738e8fcb-4e21-4178-abb0-f09704e1551b
+  DisplayName: Sinistre-7.jpg
+  CheckSum: 32e148eb96cc6c663c5e2e093dfde7dfa522fa73ff3b9d3bd923251868b79a6d
+  IsDeleted: false
 - RecordId: 844ef6a7-aa09-4917-9189-78ee27f87f9a
   DisplayName: Contrats-15.jpg
   CheckSum: 2f0291e35a132183c66717498fa4ec606cf7ef512c480aa14cac5ffb9779fe3a
@@ -392,6 +465,10 @@ adx_webfile:
 - RecordId: 9af9cf19-323f-418f-af84-2019dc008f6d
   DisplayName: Contrats-11.jpg
   CheckSum: ef039cd92c8a534d51fd12133da9333920041e4d7f9edaa466606754155b95bf
+  IsDeleted: false
+- RecordId: 9d7734c0-4497-487a-b42c-79f308ec87bb
+  DisplayName: Sinistre-6.jpg
+  CheckSum: 688e745d1972362f244d953c143eb002e7fd557873b36d479019349bbb7b3e85
   IsDeleted: false
 - RecordId: a77536ef-3f70-4084-8869-2894ec74dcab
   DisplayName: portalbasictheme.css
@@ -442,6 +519,10 @@ adx_weblink:
   DisplayName: Profil
   CheckSum: fc866a299db002af8deee0afd796419ceb2d8b380d88c0e9dae2e1996186f4fe
   IsDeleted: false
+- RecordId: 21033f7b-6544-a3ee-c92d-4d137b0a40c7
+  DisplayName: Ecrire à mon gestionnaire-deleted
+  CheckSum: 17d12861f1878d1f22979ce4fec09231b2c0ce9cc213e2b6c7ee5f286657d362
+  IsDeleted: false
 - RecordId: 4765634e-5904-459c-9c11-46ee2a8f2649
   DisplayName: Accueil
   CheckSum: 9c74e6154c259ceaa48ee61b274b6150e0eee20129043839436880c19059add9
@@ -453,6 +534,10 @@ adx_weblink:
 - RecordId: 4b7d3d9e-0a27-af8e-c026-a8918c0b74bf
   DisplayName: Mes Contrats
   CheckSum: 0420f1299262420ac7664664d199c85d13a3c52353d1067ab04e905cd81091fb
+  IsDeleted: false
+- RecordId: 928f8422-4701-4e61-cd9a-9ece8cddd56d
+  DisplayName: Détail Sinistre
+  CheckSum: 35340e3c027b1fa5dd5e236430599dfa7d536db3bbaa819c1593f43ad03fac21
   IsDeleted: false
 adx_weblinkset:
 - RecordId: 747e0103-50b7-4c54-a347-689fb2d0d682
@@ -474,7 +559,11 @@ adx_webpage:
   IsDeleted: false
 - RecordId: 1bfac6ac-2d9f-96c7-d5f0-3df8653095d9
   DisplayName: Mes Contrats
-  CheckSum: 4fa0a54c15b3c73f2083b0d1c86907eaee0ae895a23588811594879bf9084918
+  CheckSum: 341383901218c236aed8de3c6383eef0537a2a9e8908bfeda86c915b47c3027c
+  IsDeleted: false
+- RecordId: 2b0823ef-cde3-cef4-d8bd-ef7ae51a6391
+  DisplayName: Détail Sinistre
+  CheckSum: c45c305e511566e8404fbf7f89fb00c3798cd3d1c519edc1c92cf9af92c7d995
   IsDeleted: false
 - RecordId: 3728dd70-6505-4ce4-bc0c-8d6bdbc191c3
   DisplayName: Accès refusé
@@ -508,13 +597,21 @@ adx_webpage:
   DisplayName: Recherche
   CheckSum: 62ab2826022827e9c06ed0d1041fa3d468809f4d488fc34a9ff2da2a300fdf62
   IsDeleted: false
+- RecordId: b4e11b49-9bc4-7cb0-c8e7-6e46b4435a96
+  DisplayName: Détail Sinistre
+  CheckSum: 7360f21c4491559a6eef70d6f3972ed066fae816b092879a1c722a5ae6da0767
+  IsDeleted: false
 - RecordId: d6e69b8d-f499-03b9-7582-4e3e702f891c
   DisplayName: Déclarer un sinistre
   CheckSum: 922279526541974737c325dc357a3a8e24c23da22c6f7567d1ca292d2fe64ffc
   IsDeleted: false
 - RecordId: db7d3545-bcb9-4073-3cec-4d9431906c8f
   DisplayName: Déclarer un sinistre
-  CheckSum: cb3f2aedd193ee1ef3956d8714ee46f76b3d105f4497d92a9d69f414bb9880ab
+  CheckSum: a3d03d9a0e06964ff1643a2063e60016cb909a5044155daa555604a76b7526a6
+  IsDeleted: false
+- RecordId: e3bab319-b005-f489-cb77-c26568374cc7
+  DisplayName: Ecrire à mon gestionnaire-deleted
+  CheckSum: d1eaae614b1f4d92c3653864c3f722d2c56640c0bcc0cd7b7d67766df1d83532
   IsDeleted: false
 - RecordId: e3de779b-1a27-9a9a-9b64-9c821595aa60
   DisplayName: Mes Contrats
@@ -526,9 +623,17 @@ adx_webpage:
   IsDeleted: false
 - RecordId: eae8d836-97e9-1ccd-a67d-84e611bdad81
   DisplayName: Mes Sinistres
-  CheckSum: 19fd5795e9b16d2c3850dc5a28d2e5ae9cb827dc28574c1142deb61583140c16
+  CheckSum: d9e5500a2b64c9dd7c55dd009f034ff16f64b6d3a8e555de1d6099cb7a579b50
+  IsDeleted: false
+- RecordId: f8a47c99-3d0b-0af2-01c5-89f9fbf4e749
+  DisplayName: Ecrire à mon gestionnaire-deleted
+  CheckSum: 851ab38118a499dd4dda7001e205c5bda23eab391d3667ce6a68ec077dba9429
   IsDeleted: false
 adx_webpageaccesscontrolrule:
+- RecordId: 41181181-5922-10f3-865a-d9163c0d03d1
+  DisplayName: Restrict Read on Ecrire à mon gestionnaire
+  CheckSum: 43cb9ca6c0a47cda97097f3c1d0366c413db924a95254a2ec12ba3abb6c7cb5f
+  IsDeleted: false
 - RecordId: 4aedc384-238e-82d0-893f-b25f78319bd9
   DisplayName: Restrict Read on Mes Contrats
   CheckSum: e22420acc43cf03827d3d1adf7903a8217c1a80a9c7720de95cc16e6f561db47
@@ -549,10 +654,18 @@ adx_webpageaccesscontrolrule:
   DisplayName: Restrict Read on Déclarer un sinistre
   CheckSum: facc18342c09f41af11bcc52fd2dedc5f5da591b2af823769339ad14ea343018
   IsDeleted: false
+- RecordId: fec68062-e8e3-d3a8-2b95-3122b2bf30cc
+  DisplayName: Restrict Read on Détail Sinistre
+  CheckSum: 5a01de4143d9a3c6c7475d2c71e29677147973dae2afd16cfc3a6bfb50c9a802
+  IsDeleted: false
 adx_webpageaccesscontrolrule_webrole:
 - RecordId: 7764e39e-6cbf-4d8f-8913-19dda7c17e72
   DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:55aced7e-8867-45cd-a380-3a260c9a941a:adx_webrole
   CheckSum: 1f765470877cfb3e375209906df306e9c390bffca0bab54025b8f7dc30bc2eb5
+  IsDeleted: false
+- RecordId: c4b44252-0fe4-f111-84e8-6045bd1ace1d
+  DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:41181181-5922-10f3-865a-d9163c0d03d1:adx_webrole
+  CheckSum: a07f7cc9f853c04174c336ee0d8f9b847e9ab87037754bf2b3119b34428c6ec2
   IsDeleted: false
 - RecordId: c4b44252-0fe4-f111-84e8-6045bd1ace1d
   DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:4aedc384-238e-82d0-893f-b25f78319bd9:adx_webrole
@@ -565,6 +678,10 @@ adx_webpageaccesscontrolrule_webrole:
 - RecordId: c4b44252-0fe4-f111-84e8-6045bd1ace1d
   DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:bfb39d85-ebd6-c966-2993-af8ee527ebda:adx_webrole
   CheckSum: c90f8c5e6b8b4927c77cd81dd8cc70c7082d1422b4731824653abe86f2818e2e
+  IsDeleted: false
+- RecordId: c4b44252-0fe4-f111-84e8-6045bd1ace1d
+  DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:fec68062-e8e3-d3a8-2b95-3122b2bf30cc:adx_webrole
+  CheckSum: ee2f489e098ec051d43cb7d675352a44301087c71203f4bc60dd825730251d99
   IsDeleted: false
 adx_webrole:
 - RecordId: 21a00905-4f26-4979-9409-720861528a5d
@@ -680,6 +797,30 @@ annotation:
 - RecordId: 7852d19b-04e4-f111-84e8-6045bd1ace1d
   DisplayName: Contrats-15.jpg
   CheckSum: dd5c63a6a35dfe9464858fee3d85426b4f5a9ed4fd4e9be7c6574a975dedba39
+  IsDeleted: false
+- RecordId: 796e61dc-e1e7-f111-84ea-6045bd1ace1d
+  DisplayName: Sinistre-2.jpg
+  CheckSum: 7319c7ba263825b8c61646bc7c4d8c5930b5aa1ee49e353914ab25769a5057f2
+  IsDeleted: false
+- RecordId: 7a6e61dc-e1e7-f111-84ea-6045bd1ace1d
+  DisplayName: Sinistre-5.jpg
+  CheckSum: 1f5af1b82ed850dfd9886fe310af3b6e071fec3f24eaced7d32881e31d5a4790
+  IsDeleted: false
+- RecordId: 7b6e61dc-e1e7-f111-84ea-6045bd1ace1d
+  DisplayName: Sinistre.jpg
+  CheckSum: e0772fb1b40614e75e340b7f16f4ce122052ed679714d565d408199f5e0ae2bb
+  IsDeleted: false
+- RecordId: 846e61dc-e1e7-f111-84ea-6045bd1ace1d
+  DisplayName: Sinistre-4.jpg
+  CheckSum: f304f3f965a59251727d5db7d0248f2e11efd2d56282db0331a0077940403c2e
+  IsDeleted: false
+- RecordId: 8d6e61dc-e1e7-f111-84ea-6045bd1ace1d
+  DisplayName: Sinistre-6.jpg
+  CheckSum: f591d1a9e22b04ae9a1dc1389356e22994ac77fc12c594b7b519d67152a201e0
+  IsDeleted: false
+- RecordId: 926e61dc-e1e7-f111-84ea-6045bd1ace1d
+  DisplayName: Sinistre-7.jpg
+  CheckSum: e4f3e43889c092ad265b2fc4480ac0da55b4c1dd09ddf67add9ecd29f65eac69
   IsDeleted: false
 - RecordId: a830e150-eee3-f111-84e8-6045bd1ace1d
   DisplayName: robots.txt
