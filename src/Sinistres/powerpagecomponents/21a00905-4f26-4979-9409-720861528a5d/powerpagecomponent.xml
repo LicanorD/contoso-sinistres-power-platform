@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="21a00905-4f26-4979-9409-720861528a5d">
+  <content>{"anonymoususersrole":true,"authenticatedusersrole":false}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Utilisateurs anonymes</name>
+  <powerpagecomponenttype>11</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

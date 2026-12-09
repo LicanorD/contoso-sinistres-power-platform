@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_ea7df858-7b69-4582-93fc-4ab89e4b2659">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Accorde 5 000 € d'indemnisation au sinistre S-0021 et clôture le dossier</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Accorde 5 000 € d'indemnisation au sinistre S-0021 et clôture le dossier</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_383a4f4d-c0ef-4589-be32-586eaaab0680</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

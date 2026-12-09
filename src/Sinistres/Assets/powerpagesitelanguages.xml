@@ -1,0 +1,15 @@
+<powerpagesitelanguages>
+  <powerpagesitelanguage powerpagesitelanguageid="a8981271-3373-4b0d-80db-f76badadf4d6">
+    <content>{"publishingstate":"804b4223-fd5d-4791-9058-d62f63de8ff3","systemlanguage":1036}</content>
+    <displayname>français</displayname>
+    <iscustomizable>1</iscustomizable>
+    <languagecode>fr-FR</languagecode>
+    <lcid>1036</lcid>
+    <name>French - France</name>
+    <powerpagesiteid>
+      <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+    </powerpagesiteid>
+    <statecode>0</statecode>
+    <statuscode>1</statuscode>
+  </powerpagesitelanguage>
+</powerpagesitelanguages>

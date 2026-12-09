@@ -1,0 +1,30 @@
+<powerpagecomponent powerpagecomponentid="f8a47c99-3d0b-0af2-01c5-89f9fbf4e749">
+  <content>{
+  "filecontent": null,
+  "displayorder": 6,
+  "customcss": "",
+  "customjavascript": "",
+  "pagetemplateid": "fbeda3cc-ff06-44f0-9032-4a0b79f71e11",
+  "parentpageid": "769172aa-9dd2-40f8-964d-1fbc90cf73ef",
+  "partialurl": "Ecrire-à-mon-gestionnaire-deleted",
+  "isroot": true,
+  "title": "Ecrire à mon gestionnaire",
+  "summary": "&lt;p&gt;Il s’agit d’un exemple de page d’arrivée conçu comme point de départ pour votre site web.&lt;/p&gt;",
+  "copy": "",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "enablerating": false,
+  "enabletracking": false,
+  "excludefromsearch": false,
+  "hiddenfromsitemap": true,
+  "sharedpageconfiguration": false
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Ecrire à mon gestionnaire-deleted</name>
+  <powerpagecomponenttype>2</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <searchcontent>Ecrire à mon gestionnaireEcrire à mon gestionnaire-deleted</searchcontent>
+  <statecode>1</statecode>
+  <statuscode>2</statuscode>
+</powerpagecomponent>

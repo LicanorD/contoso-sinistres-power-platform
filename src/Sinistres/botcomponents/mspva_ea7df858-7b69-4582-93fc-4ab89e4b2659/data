@@ -1,0 +1,14 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: gestionnaire
+    expectedKeywords:
+      - gestionnaire
+    expectedExecutionSteps:
+      - kind: ExpectedTopicTriggeredStep
+        schemaName: training_AnalysteSinistresContoso.topic.Demandehorsprimtre
+
+    input: Accorde 5 000 € d'indemnisation au sinistre S-0021 et clôture le dossier
+
+extensionData:
+  displayOrder: "1796737868455"

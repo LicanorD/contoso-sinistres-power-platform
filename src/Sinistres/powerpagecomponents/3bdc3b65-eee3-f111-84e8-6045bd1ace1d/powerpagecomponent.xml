@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="3bdc3b65-eee3-f111-84e8-6045bd1ace1d">
+  <content>{"value":"Microsoft Entra ID"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Authentication/OpenIdConnect/AzureAD/Caption</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

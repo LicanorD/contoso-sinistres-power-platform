@@ -1,0 +1,2 @@
+kind: RegexEntity
+pattern: S-\d{4}

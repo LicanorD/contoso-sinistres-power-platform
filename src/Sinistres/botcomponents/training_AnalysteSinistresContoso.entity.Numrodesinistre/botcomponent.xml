@@ -1,0 +1,10 @@
+<botcomponent schemaname="training_AnalysteSinistresContoso.entity.Numrodesinistre">
+  <componenttype>11</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Numéro de sinistre</name>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

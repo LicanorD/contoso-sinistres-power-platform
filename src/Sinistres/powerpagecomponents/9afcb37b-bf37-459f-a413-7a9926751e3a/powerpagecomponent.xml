@@ -1,0 +1,42 @@
+<powerpagecomponent powerpagecomponentid="9afcb37b-bf37-459f-a413-7a9926751e3a">
+  <content>{
+  "filecontent": null,
+  "copy": "&lt;div data-component-theme=\"portalThemeColor11\" class=\"row sectionBlockLayout text-start\" style=\"display: flex; flex-wrap: wrap; margin: 0px; min-height: auto; padding: 8px;\"&gt;\n  &lt;div class=\"container\" style=\"padding: 0px; display: flex; flex-wrap: wrap;\"&gt;\n    &lt;div class=\"col-lg-12 columnBlockLayout\" style=\"flex-grow: 1; display: flex; flex-direction: column; min-width: 300px;\"&gt;\n      &lt;h1 style=\"text-align: left;\"&gt;Votre espace assuré&lt;/h1&gt;\n      &lt;p&gt;Déclarez un sinistre, suivez vos dossiers et échangez avec votre gestionnaire.&lt;/p&gt;\n      &lt;a href=\"/Déclarer-un-sinistre\" class=\"btn button1\"&gt;Déclarer un sinistre&lt;/a&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n",
+  "displayorder": 1,
+  "enablerating": false,
+  "enabletracking": false,
+  "excludefromsearch": false,
+  "feedbackpolicy": 756150005,
+  "hiddenfromsitemap": false,
+  "isroot": false,
+  "pagetemplateid": "fbeda3cc-ff06-44f0-9032-4a0b79f71e11",
+  "partialurl": "/",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "rootwebpageid": "769172aa-9dd2-40f8-964d-1fbc90cf73ef",
+  "sharedpageconfiguration": false,
+  "summary": "&lt;p&gt;This is a sample landing page for you to start creating your website.&lt;/p&gt;",
+  "title": "Accueil",
+  "parentpageid": null
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Accueil</name>
+  <powerpagecomponenttype>2</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <powerpagesitelanguageid>
+    <powerpagesitelanguageid>a8981271-3373-4b0d-80db-f76badadf4d6</powerpagesitelanguageid>
+  </powerpagesitelanguageid>
+  <searchcontent>Accueil&lt;div data-component-theme="portalThemeColor11" class="row sectionBlockLayout text-start" style="display: flex; flex-wrap: wrap; margin: 0px; min-height: auto; padding: 8px;"&gt;
+  &lt;div class="container" style="padding: 0px; display: flex; flex-wrap: wrap;"&gt;
+    &lt;div class="col-lg-12 columnBlockLayout" style="flex-grow: 1; display: flex; flex-direction: column; min-width: 300px;"&gt;
+      &lt;h1 style="text-align: left;"&gt;Votre espace assuré&lt;/h1&gt;
+      &lt;p&gt;Déclarez un sinistre, suivez vos dossiers et échangez avec votre gestionnaire.&lt;/p&gt;
+      &lt;a href="/Déclarer-un-sinistre" class="btn button1"&gt;Déclarer un sinistre&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+Accueil</searchcontent>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

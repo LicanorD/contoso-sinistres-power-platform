@@ -1,0 +1,13 @@
+kind: AdaptiveDialog
+modelDescription: Quand l'utilisateur veut analyser un sinistre sans donner de numéro au format S-0000 (par exemple en citant seulement le nom de l'assuré).
+beginDialog:
+  kind: OnRecognizedIntent
+  id: main
+  intent: {}
+  actions:
+    - kind: SendActivity
+      id: sendActivity_FrsO0n
+      activity: Pour analyser un sinistre, j'ai besoin de son numéro (format S-0000). Vous le trouverez sur la fiche du sinistre dans l'application.
+
+inputType: {}
+outputType: {}

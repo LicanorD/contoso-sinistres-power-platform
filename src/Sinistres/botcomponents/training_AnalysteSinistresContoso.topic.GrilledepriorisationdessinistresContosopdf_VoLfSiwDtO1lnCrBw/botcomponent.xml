@@ -1,0 +1,11 @@
+<botcomponent schemaname="training_AnalysteSinistresContoso.topic.GrilledepriorisationdessinistresContosopdf_VoLfSiwDtO1lnCrBw">
+  <componenttype>16</componenttype>
+  <description>Grille officielle de priorisation des sinistres Contoso. Contient les règles numérotées à appliquer dans l'ordre pour fixer la priorité d'un sinistre (P1 Urgente, P2 Normale, P3 Simple), les signalements à ajouter (S-1 à S-6 : déclaration tardive, pièces manquantes, information absente, exclusion possible, plafond dépassé, dossier déjà en cours) et la prochaine action à recommander au gestionnaire. À consulter pour chaque analyse de sinistre, afin de recommander une priorité et de citer la règle appliquée.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Grille de priorisation des sinistres Contoso.pdf</name>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

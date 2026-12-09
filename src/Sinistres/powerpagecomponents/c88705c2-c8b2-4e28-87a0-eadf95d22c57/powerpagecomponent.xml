@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="c88705c2-c8b2-4e28-87a0-eadf95d22c57">
+  <content>{"description":"Indique si le modèle Web d’en-tête met en cache la sortie.","value":"True"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Header/OutputCache/Enabled</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

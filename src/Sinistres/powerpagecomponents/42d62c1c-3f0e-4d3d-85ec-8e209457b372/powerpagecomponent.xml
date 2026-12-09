@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="42d62c1c-3f0e-4d3d-85ec-8e209457b372">
+  <content>{"description":"Valeur de date/heure au format GMT pour représenter la date d’effet des conditions générales actuellement publiées. Si l’acceptation des termes est activée, les utilisateurs du portail qui n’ont pas accepté les termes après cette date devront les accepter lors de leur prochaine connexion. Si la date n’est pas fournie et que l’acceptation des termes est activée, les termes seront affichés à chaque connexion des utilisateurs au portail."}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Authentication/Registration/TermsPublicationDate</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

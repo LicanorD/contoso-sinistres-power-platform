@@ -1,0 +1,4 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  site: https://doussot.sharepoint.com/sites/SinistresProcedures/Documents%20partages/Grille%20de%20priorisation%20des%20sinistres%20Contoso.pdf

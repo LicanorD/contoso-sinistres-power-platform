@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="37c871eb-393b-4f33-a748-bd4df46ae298">
+  <content>{"description":"Valeur vrai ou faux. Si la valeur est vrai, le portail affiche les conditions générales du site. Les utilisateurs doivent accepter les conditions générales pour être considérés comme authentifiés et utiliser le site.","value":"false"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Authentication/Registration/TermsAgreementEnabled</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

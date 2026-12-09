@@ -5,7 +5,7 @@
     <IntroducedVersion>1.0</IntroducedVersion>
     <FormPresentation>1</FormPresentation>
     <FormActivationState>1</FormActivationState>
-    <form>
+    <form headerdensity="HighWithControls">
       <tabs>
         <tab verticallayout="true" id="{59987CB1-1815-4D76-8CA0-460DD0A4036A}" IsUserDefined="1">
           <labels>
@@ -35,6 +35,46 @@
                         <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
                       </cell>
                     </row>
+                    <row>
+                      <cell id="{347c1098-eaa6-4a79-8d4d-b37b1ed00d17}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Message" languagecode="1036" />
+                        </labels>
+                        <control id="training_message" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="training_message" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d6bd7653-e7ab-4e5e-a3c6-6f21be033c17}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Pièce jointe" languagecode="1036" />
+                        </labels>
+                        <control id="training_piecejointe" classid="{0A7FF475-B016-4687-9CE5-042BFDBD6519}" datafieldname="training_piecejointe" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c98e3b8f-fd9b-41e3-8ca3-f76c1b8943fd}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Visible par l'assuré" languagecode="1036" />
+                        </labels>
+                        <control id="training_visibleparlassure" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="training_visibleparlassure" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c3245dce-f774-48e3-b0be-2f92b4ee41a3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Sinistre" languagecode="1036" />
+                        </labels>
+                        <control id="training_sinistre" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="training_sinistre" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_3" id="3eefa4fc-698c-466d-a4ea-96fec0e7e1da" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="Nouvelle section" languagecode="1036" />
+                  </labels>
+                  <rows>
+                    <row />
                   </rows>
                 </section>
               </sections>
@@ -42,11 +82,56 @@
           </columns>
         </tab>
       </tabs>
+      <header id="{e8571f45-cdb7-48dc-bf53-a010f6e7d915}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{71e21fbf-ca22-4c55-a53e-99236abbee57}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{47e6d500-e808-4ff3-9b1c-dda1e8de8c9b}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{83bb3bc4-9ff6-418e-a546-eb53d7873a61}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{79e6f770-5e03-429c-803a-8fd2d320bb86}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{09f915c0-b389-451e-bf95-ec9af7e97035}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{c0febbed-1613-4a1c-8933-25fa2c508d76}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{86dfb2ce-3714-4d39-9f60-216fa13d3d4c}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
     </form>
     <IsCustomizable>1</IsCustomizable>
     <CanBeDeleted>1</CanBeDeleted>
     <LocalizedNames>
-      <LocalizedName description="Informations" languagecode="1036" />
+      <LocalizedName description="Echanges - Gestionnaire" languagecode="1036" />
     </LocalizedNames>
     <Descriptions>
       <Description description="Formulaire pour cette entité." languagecode="1036" />

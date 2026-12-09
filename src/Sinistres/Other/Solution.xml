@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ImportExportXml version="9.2.26111.138" SolutionPackageVersion="9.2" languagecode="1036" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26111.138" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26111.00138">
+<ImportExportXml version="9.2.26113.148" SolutionPackageVersion="9.2" languagecode="1036" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26113.148" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26113.00148">
   <SolutionManifest>
     <UniqueName>Sinistres</UniqueName>
     <LocalizedNames>
@@ -81,7 +81,6 @@
     </Publisher>
     <RootComponents>
       <RootComponent type="1" schemaName="contact" behavior="2" />
-      <RootComponent type="1" schemaName="training_contact" behavior="0" />
       <RootComponent type="1" schemaName="training_contrat" behavior="0" />
       <RootComponent type="1" schemaName="training_echange" behavior="0" />
       <RootComponent type="1" schemaName="training_sinistre" behavior="0" />
@@ -89,10 +88,14 @@
       <RootComponent type="1" schemaName="training_typedesinistre" behavior="0" />
       <RootComponent type="20" id="{0012030d-b7d2-f111-a05b-00224838d660}" behavior="0" />
       <RootComponent type="20" id="{1280d0a6-b7d2-f111-a05b-00224838d660}" behavior="0" />
+      <RootComponent type="29" id="{007cfa88-48e1-c8f3-81d7-33da917f4df2}" behavior="0" />
+      <RootComponent type="29" id="{39807ac2-3df2-f111-a5ed-00224838d660}" behavior="0" />
       <RootComponent type="29" id="{3a740736-bcd2-f111-a05b-00224838d660}" behavior="0" />
       <RootComponent type="29" id="{88f2e090-2ed8-f111-84e8-6045bd1ace1d}" behavior="0" />
+      <RootComponent type="29" id="{8a90e4c5-6b12-4a18-89c4-5ff582818d2c}" behavior="0" />
       <RootComponent type="29" id="{8f603838-bed2-f111-a05b-00224838d660}" behavior="0" />
       <RootComponent type="29" id="{95cdb247-24d2-f111-a05b-00224838d660}" behavior="0" />
+      <RootComponent type="29" id="{9d6d705d-9bec-f111-84ea-00224838d660}" behavior="0" />
       <RootComponent type="29" id="{c62f0eea-c2d6-f111-84e8-00224838d660}" behavior="0" />
       <RootComponent type="29" id="{ddfb8d33-c6c7-f111-a05a-00224838d660}" behavior="0" />
       <RootComponent type="60" id="{39357ca6-efd1-f111-a05b-00224838d660}" behavior="0" />
@@ -100,6 +103,7 @@
       <RootComponent type="62" schemaName="training_Gestiondessinistres" behavior="0" />
       <RootComponent type="80" schemaName="training_Gestiondessinistres" behavior="0" />
       <RootComponent type="9" schemaName="training_essentiel" behavior="0" />
+      <RootComponent type="9" schemaName="training_prioriterecommandee" behavior="0" />
     </RootComponents>
     <MissingDependencies>
       <MissingDependency>

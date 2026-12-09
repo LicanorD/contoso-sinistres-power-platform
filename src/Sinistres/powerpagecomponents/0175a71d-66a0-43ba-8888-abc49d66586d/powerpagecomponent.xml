@@ -1,0 +1,37 @@
+<powerpagecomponent powerpagecomponentid="0175a71d-66a0-43ba-8888-abc49d66586d">
+  <content>{
+  "filecontent": null,
+  "lcid": 1036,
+  "entityname": "training_sinistre",
+  "formname": "Sinistre formulaire principal",
+  "mode": 100000002,
+  "onsuccess": "756150000",
+  "successmessage": "[{\"LCID\":1036,\"Value\":\"\"}]",
+  "hideformonsuccess": true,
+  "redirectwebpage": null,
+  "redirecturl": null,
+  "captcharequired": false,
+  "showcaptchaforauthenticatedusers": false,
+  "entitypermissionsenabled": true,
+  "attachfilelabel": "[{\"LCID\":1036,\"Value\":\"\"}]",
+  "attachfilestoragelocation": 756150000,
+  "attachfilemaxsize": null,
+  "maximumnooffiles": 5,
+  "containername": "",
+  "storageaccountname": "",
+  "entitysourcetype": "756150001",
+  "recordidquerystringparametername": "id",
+  "entityFormMetadatas": [
+    "3d8fa69f-3dee-f111-84ea-00224838d660",
+    "8f54809f-e67f-4dc4-9116-7fa4822579a0"
+  ]
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Informations</name>
+  <powerpagecomponenttype>15</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

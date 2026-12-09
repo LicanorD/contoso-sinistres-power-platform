@@ -1,0 +1,17 @@
+<powerpagecomponent powerpagecomponentid="8f54809f-e67f-4dc4-9116-7fa4822579a0">
+  <content>{
+  "entityform": "0175a71d-66a0-43ba-8888-abc49d66586d",
+  "webformstep": "0175a71d-66a0-43ba-8888-abc49d66586d",
+  "type": 100000001,
+  "label": "[{\"LCID\":1036,\"Value\":\"Echanges\"}]",
+  "sectionname": "Echanges"
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Informations Echanges</name>
+  <powerpagecomponenttype>16</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

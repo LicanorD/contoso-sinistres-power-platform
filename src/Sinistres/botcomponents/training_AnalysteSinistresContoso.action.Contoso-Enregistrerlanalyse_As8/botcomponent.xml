@@ -1,0 +1,10 @@
+<botcomponent schemaname="training_AnalysteSinistresContoso.action.Contoso-Enregistrerlanalyse_As8">
+  <componenttype>9</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Contoso - Enregistrer l'analyse</name>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

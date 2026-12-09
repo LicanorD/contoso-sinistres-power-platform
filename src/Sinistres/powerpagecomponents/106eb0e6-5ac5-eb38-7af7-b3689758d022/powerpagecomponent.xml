@@ -1,0 +1,29 @@
+<powerpagecomponent powerpagecomponentid="106eb0e6-5ac5-eb38-7af7-b3689758d022">
+  <content>{
+  "displayorder": 3,
+  "customcss": "",
+  "customjavascript": "",
+  "pagetemplateid": "fbeda3cc-ff06-44f0-9032-4a0b79f71e11",
+  "parentpageid": "769172aa-9dd2-40f8-964d-1fbc90cf73ef",
+  "partialurl": "Mes-Sinistres",
+  "isroot": true,
+  "title": "Mes Sinistres",
+  "summary": "&lt;p&gt;Il s’agit d’un exemple de page d’arrivée conçu comme point de départ pour votre site web.&lt;/p&gt;",
+  "copy": "",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "enablerating": false,
+  "enabletracking": false,
+  "excludefromsearch": false,
+  "hiddenfromsitemap": true,
+  "sharedpageconfiguration": false
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Mes Sinistres</name>
+  <powerpagecomponenttype>2</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <searchcontent>Mes SinistresMes Sinistres</searchcontent>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

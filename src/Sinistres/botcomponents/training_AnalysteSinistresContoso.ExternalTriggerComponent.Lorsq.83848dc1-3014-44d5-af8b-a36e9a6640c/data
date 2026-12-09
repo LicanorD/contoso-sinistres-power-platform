@@ -1,0 +1,9 @@
+kind: ExternalTriggerConfiguration
+externalTriggerSource:
+  kind: WorkflowExternalTrigger
+  flowId: 39807ac2-3df2-f111-a5ed-00224838d660
+
+extensionData:
+  flowName: 9bc26a30-1a7c-3000-bb75-5159ff96e018
+  flowUrl: /providers/Microsoft.ProcessSimple/environments/da28cdb7-e649-ecc6-a0e2-3b3a56f438f9/flows/9bc26a30-1a7c-3000-bb75-5159ff96e018
+  triggerConnectionType: Microsoft Dataverse

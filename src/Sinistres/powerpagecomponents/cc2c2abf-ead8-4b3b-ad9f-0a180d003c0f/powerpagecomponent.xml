@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="cc2c2abf-ead8-4b3b-ad9f-0a180d003c0f">
+  <content>{"description":"Le paramètre contrôle si les pièces jointes seront affichées dans les articles de base de connaissances","value":"false"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>KnowledgeManagement/DisplayNotes</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="3a755d0c-3aa5-4044-a493-23fe38847c06">
+  <content>{"value":"true"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Forms/0dfab1b8-52b3-4e6d-ab24-cbbb540cdd76/EnableGenAIFormsAssistant</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

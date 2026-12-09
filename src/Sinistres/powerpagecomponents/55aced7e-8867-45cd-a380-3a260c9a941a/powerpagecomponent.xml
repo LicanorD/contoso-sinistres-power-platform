@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="55aced7e-8867-45cd-a380-3a260c9a941a">
+  <content>{"adx_webpageaccesscontrolrule_webrole":["7764e39e-6cbf-4d8f-8913-19dda7c17e72"],"right":1,"webpageid":"769172aa-9dd2-40f8-964d-1fbc90cf73ef"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Autoriser la modification des administrateurs</name>
+  <powerpagecomponenttype>10</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,0 +1,12 @@
+<powerpagecomponent powerpagecomponentid="769172aa-9dd2-40f8-964d-1fbc90cf73ef">
+  <content>{"displayorder":1,"enablerating":false,"enabletracking":false,"excludefromsearch":false,"feedbackpolicy":756150005,"hiddenfromsitemap":false,"isroot":true,"pagetemplateid":"fbeda3cc-ff06-44f0-9032-4a0b79f71e11","partialurl":"/","publishingstateid":"804b4223-fd5d-4791-9058-d62f63de8ff3","sharedpageconfiguration":false,"title":"Accueil"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Accueil</name>
+  <powerpagecomponenttype>2</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <searchcontent>AccueilAccueil</searchcontent>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

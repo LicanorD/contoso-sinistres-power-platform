@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="11c6c837-bdaa-4441-a97f-d2f0e9f47a87">
+  <content>{"description":"Utilisé pour regrouper un ensemble d’entités sous une entrée dans la vue par facette du type d’enregistrement.","value":"Downloads:annotation,adx_webfile"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Search/RecordTypeFacetsEntities</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

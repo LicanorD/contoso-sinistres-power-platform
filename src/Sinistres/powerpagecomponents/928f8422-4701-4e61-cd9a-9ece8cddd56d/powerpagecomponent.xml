@@ -1,0 +1,22 @@
+<powerpagecomponent powerpagecomponentid="928f8422-4701-4e61-cd9a-9ece8cddd56d">
+  <content>{
+  "filecontent": null,
+  "displayorder": 5,
+  "weblinksetid": "b6824b4f-6a01-4f99-aa4a-35c121802dd1",
+  "pageid": "2b0823ef-cde3-cef4-d8bd-ef7ae51a6391",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "displaypagevalidation": false,
+  "displayimageonly": false,
+  "displaypagechildlinks": false,
+  "openinnewwindow": false,
+  "robotsfollowlink": true
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Détail Sinistre</name>
+  <powerpagecomponenttype>5</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>1</statecode>
+  <statuscode>2</statuscode>
+</powerpagecomponent>

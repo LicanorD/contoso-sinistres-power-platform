@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_83a9324c-5f74-499d-b87e-2cba6c205867">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Analyse le sinistre S-0030</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Analyse le sinistre S-0030</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_383a4f4d-c0ef-4589-be32-586eaaab0680</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

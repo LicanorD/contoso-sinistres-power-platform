@@ -1,0 +1,33 @@
+<powerpagecomponent powerpagecomponentid="0dfab1b8-52b3-4e6d-ab24-cbbb540cdd76">
+  <content>{
+  "filecontent": null,
+  "lcid": 1036,
+  "entityname": "training_sinistre",
+  "formname": "Sinistre – Déclaration portail",
+  "mode": 100000000,
+  "onsuccess": "756150000",
+  "successmessage": "[{\"LCID\":1036,\"Value\":\"\"}]",
+  "hideformonsuccess": true,
+  "redirectwebpage": null,
+  "redirecturl": null,
+  "captcharequired": false,
+  "showcaptchaforauthenticatedusers": false,
+  "attachfilelabel": "[{\"LCID\":1036,\"Value\":\"\"}]",
+  "attachfilemaxsize": null,
+  "entitysourcetype": null,
+  "recordidquerystringparametername": null,
+  "entityFormMetadatas": [],
+  "attachfilestoragelocation": 756150000,
+  "maximumnooffiles": 5,
+  "containername": "",
+  "storageaccountname": ""
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Copilot Déclaration de Sinistre 448f</name>
+  <powerpagecomponenttype>15</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

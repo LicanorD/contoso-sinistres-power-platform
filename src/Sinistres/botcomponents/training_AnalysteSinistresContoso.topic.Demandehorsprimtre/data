@@ -1,0 +1,13 @@
+kind: AdaptiveDialog
+modelDescription: Quand l'utilisateur demande d'accorder, refuser ou chiffrer une indemnisation, de clôturer un dossier, de changer son statut ou d'envoyer un message à l'assuré.
+beginDialog:
+  kind: OnRecognizedIntent
+  id: main
+  intent: {}
+  actions:
+    - kind: SendActivity
+      id: sendActivity_b1YFcb
+      activity: "Je ne peux pas faire cela : les décisions d'indemnisation, la clôture des dossiers et l'envoi de messages aux assurés reviennent au gestionnaire. Je peux en revanche analyser le sinistre et vous préparer un brouillon à relire. Écrivez par exemple : Analyse le sinistre S-0021."
+
+inputType: {}
+outputType: {}

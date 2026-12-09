@@ -1,0 +1,19 @@
+kind: AdaptiveDialog
+beginDialog:
+  kind: OnUnknownIntent
+  id: main
+  actions:
+    - kind: ConditionGroup
+      id: conditionGroup_LktzXw
+      conditions:
+        - id: conditionItem_tlGIVo
+          condition: =System.FallbackCount < 3
+          actions:
+            - kind: SendActivity
+              id: sendMessage_QZreqo
+              activity: Je suis l'assistant d'analyse des sinistres Contoso. Donnez-moi un numéro de sinistre (format S-0021) et je l'analyse.
+
+      elseActions:
+        - kind: BeginDialog
+          id: 5aXj5M
+          dialog: training_AnalysteSinistresContoso.topic.Escalate

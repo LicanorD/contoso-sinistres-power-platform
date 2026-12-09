@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="09533e3e-d7c9-4d36-a391-30dd8d5bafd5">
+  <content>{"description":"Interdit aux mineurs d’utiliser le portail sans accord parental. Par défaut, la valeur est faux.","value":"false"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Authentication/Registration/DenyMinorsWithoutParentalConsent</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

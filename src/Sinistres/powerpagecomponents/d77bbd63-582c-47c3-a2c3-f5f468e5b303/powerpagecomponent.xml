@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="d77bbd63-582c-47c3-a2c3-f5f468e5b303">
+  <content>{"description":"Indique si le modèle Web de pied de page met en cache la sortie ou non.","value":"True"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Footer/OutputCache/Enabled</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{598eb3cf-e0e7-f111-84ea-6045bd1ace1d}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="training_sinistrename" select="1" icon="1" preview="1">
+        <row name="result" id="training_sinistreid">
+          <cell name="training_sinistrename" width="200" />
+          <cell name="training_typedesinistre" width="129" />
+          <cell name="training_statutdusinistre" width="135" />
+          <cell name="training_datededeclaration" width="161" />
+          <cell name="training_montantestime" width="128" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" output-format="xml-platform" mapping="logical">
+        <entity name="training_sinistre">
+          <attribute name="training_sinistrename" />
+          <attribute name="training_sinistreid" />
+          <attribute name="training_typedesinistre" />
+          <attribute name="training_statutdusinistre" />
+          <attribute name="training_datededeclaration" />
+          <attribute name="training_montantestime" />
+          <order attribute="training_datededeclaration" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.2.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Mes sinistres (portail)" languagecode="1036" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

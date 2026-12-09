@@ -1,0 +1,21 @@
+kind: TaskDialog
+inputs:
+  - kind: AutomaticTaskInput
+    propertyName: text
+    entity:
+      kind: RegexEntityReference
+      entityId: training_AnalysteSinistresContoso.entity.Numrodesinistre
+
+modelDescription: Récupère le dossier complet d'un sinistre à partir de son numéro (format S-0021). À utiliser avant toute analyse.
+outputs:
+  - propertyName: dossiersinistre
+
+action:
+  kind: InvokeFlowTaskAction
+  flowId: 8a90e4c5-6b12-4a18-89c4-5ff582818d2c
+  connectionProperties:
+    $kind: ConnectionProperties
+    diagnostics:
+    mode: Invoker
+
+outputMode: All

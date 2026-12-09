@@ -1,0 +1,17 @@
+<powerpagecomponent powerpagecomponentid="21b8182e-6c32-4025-8743-0daf51e61f0a">
+  <content>{
+  "description": "Il s’agit du modèle de studio par défaut. Ne le modifiez pas.",
+  "type": 756150001,
+  "usewebsiteheaderandfooter": true,
+  "webtemplateid": "56aaade8-3674-40a5-a659-28e83ee652fe",
+  "isdefault": false
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>AI Search PageTemplate</name>
+  <powerpagecomponenttype>6</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

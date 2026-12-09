@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="81af0aca-bbb9-4a70-b0ad-ec86d486fddd">
+  <content>{"description":"Le préfixe entré ici sert à filtrer le texte des notes, ce qui vous permet de contrôler les notes exposées sur le portail, par ex : *WEB*","value":"*WEB*"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>KnowledgeManagement/NotesFilter</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,0 +1,25 @@
+<powerpagecomponent powerpagecomponentid="337bc66c-44ee-f111-84ea-00224838d660">
+  <content>{
+  "onsavevalue": "true",
+  "onsavetype": 100000000,
+  "attributelogicalname": "training_visibleparlassure",
+  "type": 100000000,
+  "fieldisrequired": false,
+  "useattributedescriptionproperty": true,
+  "descriptionposition": 100000000,
+  "adddescription": false,
+  "setvalueonsave": true,
+  "ignoredefaultvalue": false,
+  "randomizeoptionsetvalues": false,
+  "entityformforcreate": "77cae833-44ee-f111-84ea-00224838d660",
+  "entityform": "77cae833-44ee-f111-84ea-00224838d660"
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Echange - Assuré training_visibleparlassure</name>
+  <powerpagecomponenttype>16</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

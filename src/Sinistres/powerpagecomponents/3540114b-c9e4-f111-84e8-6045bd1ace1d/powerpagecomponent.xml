@@ -1,0 +1,14 @@
+<powerpagecomponent powerpagecomponentid="3540114b-c9e4-f111-84e8-6045bd1ace1d">
+  <content>{
+  "value": "true",
+  "source": 0
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Authentication/Registration/RequiresInvitation</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

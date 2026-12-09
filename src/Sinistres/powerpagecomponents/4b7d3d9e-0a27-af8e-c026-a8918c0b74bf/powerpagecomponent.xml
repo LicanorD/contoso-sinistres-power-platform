@@ -1,0 +1,21 @@
+<powerpagecomponent powerpagecomponentid="4b7d3d9e-0a27-af8e-c026-a8918c0b74bf">
+  <content>{
+  "displayorder": 2,
+  "weblinksetid": "b6824b4f-6a01-4f99-aa4a-35c121802dd1",
+  "pageid": "e3de779b-1a27-9a9a-9b64-9c821595aa60",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "displaypagevalidation": false,
+  "displayimageonly": false,
+  "displaypagechildlinks": false,
+  "openinnewwindow": false,
+  "robotsfollowlink": true
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Mes Contrats</name>
+  <powerpagecomponenttype>5</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

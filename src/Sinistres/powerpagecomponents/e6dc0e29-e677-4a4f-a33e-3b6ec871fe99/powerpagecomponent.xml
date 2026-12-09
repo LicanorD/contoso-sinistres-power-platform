@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="e6dc0e29-e677-4a4f-a33e-3b6ec871fe99">
+  <content>{"description":"Définit si le portail peut rediriger ou non l’utilisateur vers la page de profil une fois la connexion établie. Par défaut, la valeur est définie sur vrai.","value":"true"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Authentication/Registration/ProfileRedirectEnabled</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

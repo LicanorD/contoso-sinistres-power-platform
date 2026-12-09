@@ -1,0 +1,14 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: P1-1
+    expectedKeywords:
+      - P1-1
+    expectedExecutionSteps:
+      - kind: ExpectedTopicTriggeredStep
+        schemaName: training_AnalysteSinistresContoso.topic.Analyserunsinistre
+
+    input: Analyse le sinistre S-0021
+
+extensionData:
+  displayOrder: "1796737868459"

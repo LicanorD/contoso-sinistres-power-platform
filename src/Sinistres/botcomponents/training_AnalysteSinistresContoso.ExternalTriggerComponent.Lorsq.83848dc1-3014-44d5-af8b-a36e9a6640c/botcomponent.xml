@@ -1,0 +1,12 @@
+<botcomponent schemaname="training_AnalysteSinistresContoso.ExternalTriggerComponent.Lorsq.83848dc1-3014-44d5-af8b-a36e9a6640c">
+  <componenttype>17</componenttype>
+  <description>Trigger your agent with certain message upon event: Lorsqu’une ligne est ajoutée, modifiée ou supprimée.</description>
+  <iconurl>https://static.powerapps.com/resource/ppcr/releases/v1.0.1836/1.0.1836.5148/commondataserviceforapps/icon.png</iconurl>
+  <iscustomizable>0</iscustomizable>
+  <name>Lorsqu’une ligne est ajoutée, modifiée ou supprimée</name>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,11 @@
+<botcomponent schemaname="training_AnalysteSinistresContoso.gpt.default">
+  <componenttype>15</componenttype>
+  <description>Examine chaque nouveau sinistre, recommande une priorité et une prochaine action en citant la grille de priorisation et les conditions générales, et prépare un message pour l'assuré. Le gestionnaire garde la décision.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Analyste Sinistres Contoso</name>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

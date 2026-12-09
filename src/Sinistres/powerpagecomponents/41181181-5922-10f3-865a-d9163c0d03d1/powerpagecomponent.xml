@@ -1,0 +1,18 @@
+<powerpagecomponent powerpagecomponentid="41181181-5922-10f3-865a-d9163c0d03d1">
+  <content>{
+  "webpageid": "f8a47c99-3d0b-0af2-01c5-89f9fbf4e749",
+  "right": 2,
+  "scope": 1,
+  "adx_webpageaccesscontrolrule_webrole": [
+    "c4b44252-0fe4-f111-84e8-6045bd1ace1d"
+  ]
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Restrict Read on Ecrire à mon gestionnaire</name>
+  <powerpagecomponenttype>10</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

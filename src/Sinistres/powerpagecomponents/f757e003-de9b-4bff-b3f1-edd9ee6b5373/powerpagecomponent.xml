@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="f757e003-de9b-4bff-b3f1-edd9ee6b5373">
+  <content>{"description":"Collection d’options de filtre de nom logique de recherche. Définir une valeur ici permet d’ajouter des options de filtre de liste déroulante pour la recherche dans tout le site.\n\nCette valeur doit avoir la forme de paires nom/valeur. Le nom et la valeur doivent être séparés par deux points et les paires par un point-virgule. Par exemple : « Forums:adx_communityforum,adx_communityforumthread,adx_communityforumpost;Blogs:adx_blog,adx_blogpost,adx_blogpostcomment. »"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>search/filters</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

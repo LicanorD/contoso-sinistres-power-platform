@@ -1,0 +1,29 @@
+<powerpagecomponent powerpagecomponentid="e3de779b-1a27-9a9a-9b64-9c821595aa60">
+  <content>{
+  "displayorder": 2,
+  "customcss": "",
+  "customjavascript": "",
+  "pagetemplateid": "fbeda3cc-ff06-44f0-9032-4a0b79f71e11",
+  "parentpageid": "769172aa-9dd2-40f8-964d-1fbc90cf73ef",
+  "partialurl": "Mes-Contrats",
+  "isroot": true,
+  "title": "Mes Contrats",
+  "summary": "&lt;p&gt;Il s’agit d’un exemple de page d’arrivée conçu comme point de départ pour votre site web.&lt;/p&gt;",
+  "copy": "",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "enablerating": false,
+  "enabletracking": false,
+  "excludefromsearch": false,
+  "hiddenfromsitemap": true,
+  "sharedpageconfiguration": false
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Mes Contrats</name>
+  <powerpagecomponenttype>2</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <searchcontent>Mes ContratsMes Contrats</searchcontent>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

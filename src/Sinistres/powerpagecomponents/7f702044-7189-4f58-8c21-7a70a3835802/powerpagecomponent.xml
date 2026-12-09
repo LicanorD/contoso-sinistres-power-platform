@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="7f702044-7189-4f58-8c21-7a70a3835802">
+  <content>{"description":"Interdit aux mineurs d’utiliser le portail. Par défaut, la valeur est définie sur faux.","value":"false"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Authentication/Registration/DenyMinors</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26111.138" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26111.00138">
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26113.148" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26113.00148">
   <Entities />
   <Roles />
   <Workflows />
@@ -18,6 +18,14 @@
     <connectionreference connectionreferencelogicalname="training_sharedapprovals_eb09b">
       <connectionreferencedisplayname>Standard approvals Sinistres-eb09b</connectionreferencedisplayname>
       <connectorid>/providers/Microsoft.PowerApps/apis/shared_approvals</connectorid>
+      <iscustomizable>1</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+    <connectionreference connectionreferencelogicalname="training_sharedmicrosoftcopilotstudio_6afe9">
+      <connectionreferencedisplayname>Microsoft Copilot Studio Sinistres-6afe9</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_microsoftcopilotstudio</connectorid>
       <iscustomizable>1</iscustomizable>
       <promptingbehavior>0</promptingbehavior>
       <statecode>0</statecode>

@@ -1,0 +1,93 @@
+<powerpagecomponent powerpagecomponentid="1bfac6ac-2d9f-96c7-d5f0-3df8653095d9">
+  <content>{
+  "filecontent": null,
+  "displayorder": 2,
+  "customcss": "",
+  "customjavascript": "",
+  "pagetemplateid": "fbeda3cc-ff06-44f0-9032-4a0b79f71e11",
+  "parentpageid": "769172aa-9dd2-40f8-964d-1fbc90cf73ef",
+  "partialurl": "Mes-Contrats",
+  "isroot": false,
+  "rootwebpageid": "e3de779b-1a27-9a9a-9b64-9c821595aa60",
+  "title": "Mes Contrats",
+  "summary": "&lt;p&gt;Il s’agit d’un exemple de page d’arrivée conçu comme point de départ pour votre site web.&lt;/p&gt;",
+  "copy": "&lt;div data-component-theme=\"portalThemeColor1\" class=\"row sectionBlockLayout sec-1\" style=\"padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;\"&gt;\n  &lt;div class=\"container\" style=\"display: flex; flex-wrap: wrap; width: 100%;\"&gt;\n    &lt;div class=\"col-md-12 columnBlockLayout\" style=\"min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 56px 40px;\"&gt;\n      &lt;span style=\"font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); font-weight: 600; display: block; margin-bottom: 10px;\"&gt;Espace Assuré&lt;/span&gt;\n      &lt;h1 style=\"font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; color: #fff; margin-bottom: 12px;\"&gt;Mes Contrats&lt;/h1&gt;\n      &lt;p style=\"color: rgba(255,255,255,0.85); font-size: 1.05rem; max-width: 520px; line-height: 1.7;\"&gt;Consultez ici tous les contrats auxquels vous avez souscrit, ainsi que les détails importants qui les concernent.&lt;/p&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n&lt;div data-component-theme=\"portalThemeColor2\" class=\"row sectionBlockLayout sec-2\" style=\"padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;\"&gt;\n  &lt;div class=\"container\" style=\"display: flex; flex-wrap: wrap; width: 100%;\"&gt;\n    &lt;div class=\"col-md-12 columnBlockLayout\" style=\"min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; padding: 64px 40px;\"&gt;\n      &lt;div style=\"text-align: center; margin-bottom: 48px;\"&gt;\n        &lt;span style=\"font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); font-weight: 600; display: block; margin-bottom: 10px;\"&gt;Vos Contrats&lt;/span&gt;\n        &lt;h2 style=\"font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; color: #fff; margin-bottom: 12px;\"&gt;Liste des contrats actifs&lt;/h2&gt;\n        &lt;p style=\"color: rgba(255,255,255,0.85); max-width: 520px; margin: 0 auto; line-height: 1.7;\"&gt;Retrouvez ici un aperçu clair de vos contrats d'assurance en cours.&lt;/p&gt;\n      &lt;/div&gt;\n      {% include 'entity_list' key: 'Contrats actifs' isModern:'true' AISummaryTitle: 'AI Insights' isAISummaryExpanded:'true' AISummaryChartTypes: '[1,2,3,4,5]' isAISummaryEnabled:'false' isNLSearchEnabled:'true' rowStyle: '{\"root\":{\"backgroundColor\":\"color-mix(in oklch, var(--portalThemeColor1), transparent 100%)\",\"color\":\"color-mix(in oklch, var(--portalThemeColor1), transparent 0%)\"}}' tableStyle: '{\"border\":\"0px solid var(--portalThemeColor1)\"}' headerStyle:'{\"root\":{\"color\":\"color-mix(in oklch, var(--portalThemeColor1), transparent 0%)\"}}' %}\n    &lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n&lt;div data-component-theme=\"portalThemeColor3\" class=\"row sectionBlockLayout sec-3\" style=\"padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;\"&gt;\n  &lt;div class=\"container\" style=\"display: flex; flex-wrap: wrap; width: 100%;\"&gt;\n    &lt;div class=\"col-md-6 columnBlockLayout\" style=\"min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; padding: 64px 40px;\"&gt;\n      &lt;span style=\"font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(0, 0, 0, 0.75); font-weight: 600; display: block; margin-bottom: 10px;\"&gt;Détails du Contrat&lt;/span&gt;\n      &lt;h2 style=\"font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; color: #000000; margin-bottom: 16px;\"&gt;Informations Complètes&lt;/h2&gt;\n      &lt;p style=\"color: rgba(156, 156, 156, 0.85); line-height: 1.7; padding: 8px 0;\"&gt;Sélectionnez un contrat pour afficher les informations détaillées telles que la couverture, la durée, les bénéficiaires, et les conditions spécifiques.&lt;/p&gt;\n      &lt;button class=\"btn-grad button1\" style=\"background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #ffffff; border: none; border-radius: 999px; padding: 14px 36px; font-weight: 700; font-size: 1rem; cursor: pointer; margin-top: 8px; align-self: flex-start; background-color: rgba(0, 0, 0, 1);\"&gt;Voir mes contrats&lt;/button&gt;\n    &lt;/div&gt;\n    &lt;div class=\"col-md-6 columnBlockLayout\" style=\"min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; padding: 64px 40px;\"&gt;&lt;img src=\"/Contrats-11.jpg\" alt=\"Document de contrat d'assurance\" class=\"anim-fade\" style=\"max-width: 100%; width: 100%; height: auto; border-radius: 20px; box-shadow: 0 20px 56px rgba(0,0,0,0.13);\" /&gt;&lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n&lt;div data-component-theme=\"portalThemeColor6\" class=\"row sectionBlockLayout sec-6\" style=\"padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;\"&gt;\n  &lt;div class=\"container\" style=\"display: flex; flex-wrap: wrap; width: 100%;\"&gt;\n    &lt;div class=\"col-md-12 columnBlockLayout\" style=\"min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 72px 48px;\"&gt;\n      &lt;h2 style=\"font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 700; color: #fff; margin-bottom: 16px;\"&gt;Besoin d'aide ?&lt;/h2&gt;\n      &lt;p style=\"color: rgba(255,255,255,0.85); max-width: 500px; line-height: 1.7; margin-bottom: 36px; padding: 8px 0;\"&gt;Contactez notre service client pour toute question concernant vos contrats ou leur gestion.&lt;/p&gt;\n      &lt;button class=\"button1\" style=\"background: rgba(255,255,255,0.5); color: var(--brand); border: none; border-radius: 999px; padding: 14px 40px; font-weight: 700; font-size: 1rem; cursor: pointer; box-shadow: 0 8px 24px rgba(0,0,0,0.15);\"&gt;Nous contacter&lt;/button&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n&lt;div data-component-theme=\"portalThemeColor7\" class=\"row sectionBlockLayout sec-7\" style=\"padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;\"&gt;\n  &lt;div class=\"container\" style=\"display: flex; flex-wrap: wrap; width: 100%;\"&gt;\n    &lt;div class=\"col-md-12 columnBlockLayout\" style=\"min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; padding: 64px 40px;\"&gt;\n      &lt;div style=\"text-align: center; margin-bottom: 48px;\"&gt;\n        &lt;span style=\"font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); font-weight: 600; display: block; margin-bottom: 10px;\"&gt;FAQ&lt;/span&gt;\n        &lt;h2 style=\"font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; color: #fff; margin-bottom: 12px;\"&gt;Questions fréquentes&lt;/h2&gt;\n      &lt;/div&gt;\n      &lt;div style=\"max-width: 720px; margin: 0 auto;\"&gt;\n        &lt;div style=\"padding: 14px 20px; background: rgba(255,255,255,0.12); border-radius: 8px; margin-bottom: 4px; font-weight: 700; color: #fff;\"&gt;Comment accéder à mes contrats ?&lt;/div&gt;\n        &lt;p style=\"padding: 12px 20px 20px; border-left: 3px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.85);\"&gt;Connectez-vous à votre espace assuré avec vos identifiants pour consulter tous vos contrats.&lt;/p&gt;\n        &lt;div style=\"padding: 14px 20px; background: rgba(255,255,255,0.12); border-radius: 8px; margin-bottom: 4px; font-weight: 700; color: #fff;\"&gt;Puis-je modifier mes informations personnelles ?&lt;/div&gt;\n        &lt;p style=\"padding: 12px 20px 20px; border-left: 3px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.85);\"&gt;Oui, vous pouvez mettre à jour vos informations directement depuis votre espace personnel.&lt;/p&gt;\n        &lt;div style=\"padding: 14px 20px; background: rgba(255,255,255,0.12); border-radius: 8px; margin-bottom: 4px; font-weight: 700; color: #fff;\"&gt;Comment contacter le support ?&lt;/div&gt;\n        &lt;p style=\"padding: 12px 20px 20px; border-left: 3px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.85);\"&gt;Utilisez le bouton \"Nous contacter\" ci-dessus pour envoyer une demande à notre équipe d'assistance.&lt;/p&gt;\n      &lt;/div&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "enablerating": false,
+  "enabletracking": false,
+  "excludefromsearch": false,
+  "hiddenfromsitemap": true,
+  "sharedpageconfiguration": false
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Mes Contrats</name>
+  <powerpagecomponenttype>2</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <powerpagesitelanguageid>
+    <powerpagesitelanguageid>a8981271-3373-4b0d-80db-f76badadf4d6</powerpagesitelanguageid>
+  </powerpagesitelanguageid>
+  <searchcontent>Mes Contrats&lt;div data-component-theme="portalThemeColor1" class="row sectionBlockLayout sec-1" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;"&gt;
+  &lt;div class="container" style="display: flex; flex-wrap: wrap; width: 100%;"&gt;
+    &lt;div class="col-md-12 columnBlockLayout" style="min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 56px 40px;"&gt;
+      &lt;span style="font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); font-weight: 600; display: block; margin-bottom: 10px;"&gt;Espace Assuré&lt;/span&gt;
+      &lt;h1 style="font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; color: #fff; margin-bottom: 12px;"&gt;Mes Contrats&lt;/h1&gt;
+      &lt;p style="color: rgba(255,255,255,0.85); font-size: 1.05rem; max-width: 520px; line-height: 1.7;"&gt;Consultez ici tous les contrats auxquels vous avez souscrit, ainsi que les détails importants qui les concernent.&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div data-component-theme="portalThemeColor2" class="row sectionBlockLayout sec-2" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;"&gt;
+  &lt;div class="container" style="display: flex; flex-wrap: wrap; width: 100%;"&gt;
+    &lt;div class="col-md-12 columnBlockLayout" style="min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; padding: 64px 40px;"&gt;
+      &lt;div style="text-align: center; margin-bottom: 48px;"&gt;
+        &lt;span style="font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); font-weight: 600; display: block; margin-bottom: 10px;"&gt;Vos Contrats&lt;/span&gt;
+        &lt;h2 style="font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; color: #fff; margin-bottom: 12px;"&gt;Liste des contrats actifs&lt;/h2&gt;
+        &lt;p style="color: rgba(255,255,255,0.85); max-width: 520px; margin: 0 auto; line-height: 1.7;"&gt;Retrouvez ici un aperçu clair de vos contrats d'assurance en cours.&lt;/p&gt;
+      &lt;/div&gt;
+      {% include 'entity_list' key: 'Contrats actifs' isModern:'true' AISummaryTitle: 'AI Insights' isAISummaryExpanded:'true' AISummaryChartTypes: '[1,2,3,4,5]' isAISummaryEnabled:'false' isNLSearchEnabled:'true' rowStyle: '{"root":{"backgroundColor":"color-mix(in oklch, var(--portalThemeColor1), transparent 100%)","color":"color-mix(in oklch, var(--portalThemeColor1), transparent 0%)"}}' tableStyle: '{"border":"0px solid var(--portalThemeColor1)"}' headerStyle:'{"root":{"color":"color-mix(in oklch, var(--portalThemeColor1), transparent 0%)"}}' %}
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div data-component-theme="portalThemeColor3" class="row sectionBlockLayout sec-3" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;"&gt;
+  &lt;div class="container" style="display: flex; flex-wrap: wrap; width: 100%;"&gt;
+    &lt;div class="col-md-6 columnBlockLayout" style="min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; padding: 64px 40px;"&gt;
+      &lt;span style="font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(0, 0, 0, 0.75); font-weight: 600; display: block; margin-bottom: 10px;"&gt;Détails du Contrat&lt;/span&gt;
+      &lt;h2 style="font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; color: #000000; margin-bottom: 16px;"&gt;Informations Complètes&lt;/h2&gt;
+      &lt;p style="color: rgba(156, 156, 156, 0.85); line-height: 1.7; padding: 8px 0;"&gt;Sélectionnez un contrat pour afficher les informations détaillées telles que la couverture, la durée, les bénéficiaires, et les conditions spécifiques.&lt;/p&gt;
+      &lt;button class="btn-grad button1" style="background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #ffffff; border: none; border-radius: 999px; padding: 14px 36px; font-weight: 700; font-size: 1rem; cursor: pointer; margin-top: 8px; align-self: flex-start; background-color: rgba(0, 0, 0, 1);"&gt;Voir mes contrats&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-6 columnBlockLayout" style="min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; padding: 64px 40px;"&gt;&lt;img src="/Contrats-11.jpg" alt="Document de contrat d'assurance" class="anim-fade" style="max-width: 100%; width: 100%; height: auto; border-radius: 20px; box-shadow: 0 20px 56px rgba(0,0,0,0.13);" /&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div data-component-theme="portalThemeColor6" class="row sectionBlockLayout sec-6" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;"&gt;
+  &lt;div class="container" style="display: flex; flex-wrap: wrap; width: 100%;"&gt;
+    &lt;div class="col-md-12 columnBlockLayout" style="min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 72px 48px;"&gt;
+      &lt;h2 style="font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 700; color: #fff; margin-bottom: 16px;"&gt;Besoin d'aide ?&lt;/h2&gt;
+      &lt;p style="color: rgba(255,255,255,0.85); max-width: 500px; line-height: 1.7; margin-bottom: 36px; padding: 8px 0;"&gt;Contactez notre service client pour toute question concernant vos contrats ou leur gestion.&lt;/p&gt;
+      &lt;button class="button1" style="background: rgba(255,255,255,0.5); color: var(--brand); border: none; border-radius: 999px; padding: 14px 40px; font-weight: 700; font-size: 1rem; cursor: pointer; box-shadow: 0 8px 24px rgba(0,0,0,0.15);"&gt;Nous contacter&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div data-component-theme="portalThemeColor7" class="row sectionBlockLayout sec-7" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;"&gt;
+  &lt;div class="container" style="display: flex; flex-wrap: wrap; width: 100%;"&gt;
+    &lt;div class="col-md-12 columnBlockLayout" style="min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; padding: 64px 40px;"&gt;
+      &lt;div style="text-align: center; margin-bottom: 48px;"&gt;
+        &lt;span style="font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); font-weight: 600; display: block; margin-bottom: 10px;"&gt;FAQ&lt;/span&gt;
+        &lt;h2 style="font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; color: #fff; margin-bottom: 12px;"&gt;Questions fréquentes&lt;/h2&gt;
+      &lt;/div&gt;
+      &lt;div style="max-width: 720px; margin: 0 auto;"&gt;
+        &lt;div style="padding: 14px 20px; background: rgba(255,255,255,0.12); border-radius: 8px; margin-bottom: 4px; font-weight: 700; color: #fff;"&gt;Comment accéder à mes contrats ?&lt;/div&gt;
+        &lt;p style="padding: 12px 20px 20px; border-left: 3px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.85);"&gt;Connectez-vous à votre espace assuré avec vos identifiants pour consulter tous vos contrats.&lt;/p&gt;
+        &lt;div style="padding: 14px 20px; background: rgba(255,255,255,0.12); border-radius: 8px; margin-bottom: 4px; font-weight: 700; color: #fff;"&gt;Puis-je modifier mes informations personnelles ?&lt;/div&gt;
+        &lt;p style="padding: 12px 20px 20px; border-left: 3px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.85);"&gt;Oui, vous pouvez mettre à jour vos informations directement depuis votre espace personnel.&lt;/p&gt;
+        &lt;div style="padding: 14px 20px; background: rgba(255,255,255,0.12); border-radius: 8px; margin-bottom: 4px; font-weight: 700; color: #fff;"&gt;Comment contacter le support ?&lt;/div&gt;
+        &lt;p style="padding: 12px 20px 20px; border-left: 3px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.85);"&gt;Utilisez le bouton "Nous contacter" ci-dessus pour envoyer une demande à notre équipe d'assistance.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+Mes Contrats</searchcontent>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

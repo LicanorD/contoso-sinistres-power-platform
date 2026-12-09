@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{a229086c-2cee-f111-84ea-00224838d660}</formid>
+    <IntroducedVersion>1.0.2.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{59987CB1-1815-4D76-8CA0-460DD0A4036A}" IsUserDefined="1" labelid="{b88eef02-6ac2-4822-bb41-89fd6ef1466c}">
+          <labels>
+            <label description="Général" languagecode="1036" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{8FFA4A6B-44D3-4284-BEAB-96CCBD58373D}" labelid="{d7f36fa2-1a15-4c03-9c04-dab5b32819f9}">
+                  <labels>
+                    <label description="Général" languagecode="1036" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{FF1825EC-A1C6-42E6-A6BB-DFCB6D521CDB}" labelid="{e9153326-d634-4653-99ff-a0899ec73ef7}">
+                        <labels>
+                          <label description="Propriétaire" languagecode="1036" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{347c1098-eaa6-4a79-8d4d-b37b1ed00d17}" locklevel="0" colspan="1" rowspan="1" labelid="{efe1c59d-d30f-4f14-859a-6c1a9a91a26f}">
+                        <labels>
+                          <label description="Message" languagecode="1036" />
+                        </labels>
+                        <control id="training_message" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="training_message" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{e8571f45-cdb7-48dc-bf53-a010f6e7d915}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{71e21fbf-ca22-4c55-a53e-99236abbee57}" showlabel="false" labelid="{861c96bd-3c49-4375-a44c-5a096f4ad3f4}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{47e6d500-e808-4ff3-9b1c-dda1e8de8c9b}" showlabel="false" labelid="{75172fe7-928d-4bc5-b1d3-2f44cdbf0764}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{83bb3bc4-9ff6-418e-a546-eb53d7873a61}" showlabel="false" labelid="{8e9446cb-2470-415f-b7b8-30c0d8e5763c}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{79e6f770-5e03-429c-803a-8fd2d320bb86}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{09f915c0-b389-451e-bf95-ec9af7e97035}" showlabel="false" labelid="{dfeae410-2659-4ae1-b83c-18b0980914ab}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{c0febbed-1613-4a1c-8933-25fa2c508d76}" showlabel="false" labelid="{a8b67c65-95f2-408d-ac77-2f476cc6f037}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{86dfb2ce-3714-4d39-9f60-216fa13d3d4c}" showlabel="false" labelid="{750f5bbf-6cea-4d09-b7f3-27b31edd5472}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="1" FallbackForm="true">
+        <Role Id="{627090ff-40a3-4053-8790-584edc5be201}" />
+        <Role Id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Echange - Assuré" languagecode="1036" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Formulaire pour cette entité." languagecode="1036" />
+    </Descriptions>
+  </systemform>
+</forms>

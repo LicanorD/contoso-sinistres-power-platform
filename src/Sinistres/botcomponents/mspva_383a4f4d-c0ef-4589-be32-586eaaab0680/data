@@ -1,0 +1,6 @@
+kind: EvaluationSet
+graders:
+  - kind: ContainsAnyGrader
+
+  - kind: ToolCallGrader
+    name: tool_name

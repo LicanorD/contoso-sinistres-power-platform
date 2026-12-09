@@ -1,0 +1,4 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  site: https://doussot.sharepoint.com/sites/SinistresProcedures/Documents%20partages/Conditions%20générales%20Contoso%20Habitation.pdf

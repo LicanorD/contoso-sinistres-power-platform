@@ -1,0 +1,21 @@
+kind: TaskDialog
+inputs:
+  - kind: AutomaticTaskInput
+    propertyName: text
+    entity:
+      kind: RegexEntityReference
+      entityId: training_AnalysteSinistresContoso.entity.Numrodesinistre
+
+modelDescription: "Enregistre dans le sinistre la priorité recommandée et l'analyse. À utiliser une seule fois, à la fin de l'analyse. Pour l'entrée Priorite : P1, P2 ou P3"
+outputs:
+  - propertyName: message
+
+action:
+  kind: InvokeFlowTaskAction
+  flowId: 007cfa88-48e1-c8f3-81d7-33da917f4df2
+  connectionProperties:
+    $kind: ConnectionProperties
+    diagnostics:
+    mode: Invoker
+
+outputMode: All

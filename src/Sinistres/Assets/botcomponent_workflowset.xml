@@ -1,4 +1,19 @@
 <botcomponent_workflowset>
+  <botcomponent_workflow botcomponentid.schemaname="training_AnalysteSinistresContoso.action.Contoso-Enregistrerlanalyse_As8" workflowid.workflowid="007cfa88-48e1-c8f3-81d7-33da917f4df2">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
+  <botcomponent_workflow botcomponentid.schemaname="training_AnalysteSinistresContoso.action.Contoso-Lireunsinistre" workflowid.workflowid="8a90e4c5-6b12-4a18-89c4-5ff582818d2c">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
+  <botcomponent_workflow botcomponentid.schemaname="training_AnalysteSinistresContoso.ExternalTriggerComponent.Lorsq.83848dc1-3014-44d5-af8b-a36e9a6640c" workflowid.workflowid="39807ac2-3df2-f111-a5ed-00224838d660">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
+  <botcomponent_workflow botcomponentid.schemaname="training_AnalysteSinistresContoso.topic.Analyserunsinistre" workflowid.workflowid="007cfa88-48e1-c8f3-81d7-33da917f4df2">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
+  <botcomponent_workflow botcomponentid.schemaname="training_AnalysteSinistresContoso.topic.Analyserunsinistre" workflowid.workflowid="8a90e4c5-6b12-4a18-89c4-5ff582818d2c">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
   <botcomponent_workflow botcomponentid.schemaname="training_Assistantdegestionnaire.topic.Consulteundossier" workflowid.workflowid="88f2e090-2ed8-f111-84e8-6045bd1ace1d">
     <iscustomizable>1</iscustomizable>
   </botcomponent_workflow>

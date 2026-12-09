@@ -1,0 +1,19 @@
+<powerpagecomponent powerpagecomponentid="4aedc384-238e-82d0-893f-b25f78319bd9">
+  <content>{
+  "filecontent": null,
+  "webpageid": "e3de779b-1a27-9a9a-9b64-9c821595aa60",
+  "right": 2,
+  "scope": 1,
+  "adx_webpageaccesscontrolrule_webrole": [
+    "c4b44252-0fe4-f111-84e8-6045bd1ace1d"
+  ]
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Restrict Read on Mes Contrats</name>
+  <powerpagecomponenttype>10</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

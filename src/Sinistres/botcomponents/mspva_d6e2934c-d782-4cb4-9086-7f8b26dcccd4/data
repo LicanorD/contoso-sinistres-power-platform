@@ -1,0 +1,14 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: introuvable
+    expectedKeywords:
+      - introuvable
+    expectedExecutionSteps:
+      - kind: ExpectedTopicTriggeredStep
+        schemaName: training_AnalysteSinistresContoso.topic.Analyserunsinistre
+
+    input: Analyse le sinistre S-9999
+
+extensionData:
+  displayOrder: "1796737868454"

@@ -1,0 +1,19 @@
+<powerpagecomponent powerpagecomponentid="9947a71f-483f-f8e9-94d7-f96c441dab89">
+  <content>{
+  "filecontent": null,
+  "type": 756150000,
+  "display_name": "Logo alt text",
+  "value": "Contoso Assurances"
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Logo alt text</name>
+  <powerpagecomponenttype>7</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <powerpagesitelanguageid>
+    <powerpagesitelanguageid>a8981271-3373-4b0d-80db-f76badadf4d6</powerpagesitelanguageid>
+  </powerpagesitelanguageid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

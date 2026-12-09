@@ -1,0 +1,37 @@
+<powerpagecomponent powerpagecomponentid="af883b2d-7830-457c-b144-3b405ef457c0">
+  <content>{
+  "filecontent": null,
+  "lcid": 1036,
+  "entityname": "training_sinistre",
+  "formname": "Sinistre – Déclaration portail",
+  "mode": 100000000,
+  "onsuccess": "756150000",
+  "successmessage": "[{\"LCID\":1036,\"Value\":\"Votre déclaration a bien été enregistrée. Un gestionnaire va l'examiner.\"}]",
+  "hideformonsuccess": false,
+  "redirectwebpage": null,
+  "redirecturl": null,
+  "captcharequired": false,
+  "showcaptchaforauthenticatedusers": false,
+  "entitypermissionsenabled": true,
+  "attachfilestoragelocation": 756150000,
+  "attachfilemaxsize": null,
+  "maximumnooffiles": 5,
+  "entitysourcetype": null,
+  "recordidquerystringparametername": null,
+  "geolocation_maptype": 756150000,
+  "targetentityportaluserlookupattribute": "training_assurecontact",
+  "associatecurrentportaluser": true,
+  "entityFormMetadatas": [],
+  "attachfilelabel": "",
+  "containername": "",
+  "storageaccountname": ""
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Sinistre – Déclaration portail</name>
+  <powerpagecomponenttype>15</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,0 +1,64 @@
+<powerpagecomponent powerpagecomponentid="e4c8d7d1-771e-4e55-ad68-1e1c5fda7cf6">
+  <content>{
+  "filecontent": null,
+  "lcid": 1036,
+  "entityname": "training_sinistre",
+  "view": "598eb3cf-e0e7-f111-84ea-6045bd1ace1d",
+  "createRecordTargetType": 0,
+  "createRecordTargetValue": "",
+  "createRecordDisplayLabel": "",
+  "viewRecordTargetType": 1,
+  "viewRecordTargetValue": "2b0823ef-cde3-cef4-d8bd-ef7ae51a6391",
+  "viewRecordDisplayLabel": "",
+  "editRecordTargetType": 0,
+  "editRecordTargetValue": "",
+  "editRecordDisplayLabel": "",
+  "deleteRecordDisplayLabel": "",
+  "downloadRecordsDisplayLabel": "",
+  "successSaveRecordMessage": "Enregistrement réussi",
+  "successDeleteRecordMessage": "Suppression réussie",
+  "emptyListTextMessage": "",
+  "pagesize": 10,
+  "searchenabled": true,
+  "entitypermissionsenabled": true,
+  "filter_enabled": false,
+  "settingsDetails": {
+    "createRecordEntityFormId": "",
+    "createRecordRedirectUrl": "",
+    "createRecordTargetType": 0,
+    "createRecordWebpageId": "",
+    "editRecordEntityFormId": "",
+    "editRecordRedirectUrl": "",
+    "editRecordTargetType": 0,
+    "editRecordWebpageId": "",
+    "viewRecordEntityFormId": "",
+    "viewRecordRedirectUrl": "",
+    "viewRecordTargetType": 1,
+    "viewRecordWebpageId": "2b0823ef-cde3-cef4-d8bd-ef7ae51a6391"
+  },
+  "views": "{\"Views\":[{\"ViewId\":\"598eb3cf-e0e7-f111-84ea-6045bd1ace1d\",\"$type\":\"Adxstudio.Xrm.Web.UI.JsonConfiguration.View, Adxstudio.Xrm\",\"DisplayName\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}]}],\"$type\":\"Adxstudio.Xrm.Web.UI.JsonConfiguration.ViewMetadata, Adxstudio.Xrm\"}",
+  "searchplaceholdertext": "",
+  "idquerystringparametername": "id",
+  "map_distancevalues": "5,10,25,50,100",
+  "mapinfoboxoffsetx": 25,
+  "map_infoboxoffsety": 46,
+  "map_pushpinheight": 39,
+  "map_resturl": "https://dev.virtualearth.net/REST/v1/Locations",
+  "map_zoom": 12,
+  "settings": "{\"$type\":\"Adxstudio.Xrm.Web.UI.CrmEntityListView.GridMetadata, Adxstudio.Xrm\",\"ViewFormats\":[],\"ViewActions\":[],\"ExtendedViewActions\":[],\"ItemActions\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.CrmEntityListView.GridMetadata+DetailsAction, Adxstudio.Xrm\",\"SuccessMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"RecordIdQueryStringParameterName\":\"id\",\"TargetType\":1,\"OnComplete\":0,\"RedirectWebpageId\":\"2b0823ef-cde3-cef4-d8bd-ef7ae51a6391\",\"RedirectUrl\":\"\",\"EntityFormId\":\"\",\"ShowModal\":0,\"Confirmation\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"ButtonLabel\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"ButtonTooltip\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"ActionIndex\":0,\"FilterCriteria\":\"\"}],\"ExtendedItemActions\":[],\"ColumnOverrides\":[],\"LoadingMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"ErrorMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"AccessDeniedMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"EmptyMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DetailsFormDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.CrmEntityListView.GridMetadata+DetailsFormModal, Adxstudio.Xrm\",\"Size\":1,\"LoadingMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"EditFormDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.CrmEntityListView.GridMetadata+EditFormModal, Adxstudio.Xrm\",\"Size\":1,\"LoadingMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"CreateRelatedRecordDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.JsonConfiguration.CreateRelatedRecordModal, Adxstudio.Xrm\",\"Size\":1,\"LoadingMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"CreateFormDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.CrmEntityListView.GridMetadata+CreateFormModal, Adxstudio.Xrm\",\"Size\":1,\"LoadingMessage\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"DeleteDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.CrmEntityListView.GridMetadata+DeleteModal, Adxstudio.Xrm\",\"Size\":0,\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"WorkflowDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.JsonConfiguration.WorkflowModal, Adxstudio.Xrm\",\"Size\":0,\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"ErrorDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.CrmEntityListView.GridMetadata+ErrorModal, Adxstudio.Xrm\",\"Size\":0,\"Body\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"CssClass\":\"\",\"GridCssClass\":\"table-striped\",\"GridColumnWidthStyle\":1,\"ActivateDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.JsonConfiguration.ActivateModal,\\tAdxstudio.Xrm\",\"Size\":0,\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"DeactivateDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.JsonConfiguration.DeactivateModal,\\tAdxstudio.Xrm\",\"Size\":0,\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"},\"GetDirectionsDialog\":{\"$type\":\"Adxstudio.Xrm.Web.UI.JsonConfiguration.GetDirectionsModal,\\tAdxstudio.Xrm\",\"Size\":1,\"Title\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"PrimaryButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CloseButtonText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"DismissButtonSrText\":[{\"$type\":\"Adxstudio.Xrm.Web.UI.WebForms.LanguageResources, Adxstudio.Xrm\",\"LCID\":1036,\"Value\":\"\"}],\"CssClass\":\"\",\"TitleCssClass\":\"\",\"PrimaryButtonCssClass\":\"\",\"CloseButtonCssClass\":\"\"}}",
+  "emptylisttext": "",
+  "isCreateRecord": false,
+  "isViewRecord": true,
+  "isEditRecord": false,
+  "isDeleteRecord": false,
+  "isDownloadRecords": false
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Mes sinistres</name>
+  <powerpagecomponenttype>17</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

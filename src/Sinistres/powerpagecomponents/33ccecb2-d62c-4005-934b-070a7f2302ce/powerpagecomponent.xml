@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="33ccecb2-d62c-4005-934b-070a7f2302ce">
+  <content>{"description":"Valeur vrai ou faux. Si la valeur est vrai, le champ Dernière connexion du contact de l’utilisateur du portail va être mis à jour avec la date et l’heure de connexion effective.","value":"False"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Authentication/LoginTrackingEnabled</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,0 +1,10 @@
+<environmentvariabledefinition schemaname="powerpages_sharedwithusers_55387526-0bcb-44ea-9402-8fdd2d45b0fa">
+  <displayname default="Power Pages Site Shared Users ">
+    <label description="Power Pages Site Shared Users " languagecode="1036" />
+  </displayname>
+  <introducedversion>1.0.2.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>

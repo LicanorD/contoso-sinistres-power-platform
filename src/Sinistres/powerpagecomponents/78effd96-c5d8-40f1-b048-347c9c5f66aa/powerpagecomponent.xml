@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="78effd96-c5d8-40f1-b048-347c9c5f66aa">
+  <content>{"description":"Remplace la requête pour la recherche sur le site, afin d’appliquer des pondérations et des filtres supplémentaires. @Query est le texte de requête saisi par un utilisateur. Référence de la syntaxe de requête Lucene : http://lucene.apache.org/core/old_versioned_docs/versions/2_9_1/queryparsersyntax.html","value":"+(@Query) _title:(@Query) _logicalname:knowledgearticle~0.9^0.3 _logicalname:annotation~0.9^0.25 _logicalname:adx_webpage~0.9^0.2 -_logicalname:adx_webfile~0.9 adx_partialurl:(@Query) _logicalname:adx_blogpost~0.9^0.1 -_logicalname:adx_communityforumthread~0.9"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>search/query</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{2da08730-06e9-f111-84ea-00224838d660}</formid>
+    <IntroducedVersion>1.0.2.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls" shownavigationbar="false">
+      <tabs>
+        <tab verticallayout="true" id="{DD78E645-72E9-4BC3-B352-950D05447454}" IsUserDefined="1" name="Sinistre" labelid="{d86f99d9-1445-4c66-8640-d8899ff67b26}">
+          <labels>
+            <label description="Votre déclaration" languagecode="1036" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{1DB68450-7354-420E-9981-DBF7692F4D18}" name="Sinistre" labelid="{18beca3f-5ab1-4d2a-8b82-e4253f54ed93}">
+                  <labels>
+                    <label description="Sinistre" languagecode="1036" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{D0722FCE-0704-4BAC-9E12-A51A5FD6B776}" labelid="{b6bc0f2b-00fa-4cbd-964f-895515c4da1e}">
+                        <labels>
+                          <label description="" languagecode="1036" />
+                        </labels>
+                        <control id="training_sinistrename" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="training_SinistreName" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e02d987b-84bc-4d2a-8d07-9873d1892151}" locklevel="0" colspan="1" rowspan="1" labelid="{1c18fbe3-8b03-4ec4-95b9-dab59f1662ec}">
+                        <labels>
+                          <label description="Contrat" languagecode="1036" />
+                        </labels>
+                        <control id="training_contrat" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="training_contrat" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{666bc21e-77b2-4243-b577-2976ebe179db}" locklevel="0" colspan="1" rowspan="1" labelid="{41563f9b-291b-42a5-bdf6-af9545b09c6f}">
+                        <labels>
+                          <label description="Type de sinistre" languagecode="1036" />
+                        </labels>
+                        <control id="training_typedesinistre" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="training_typedesinistre" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4958c764-74bd-4499-8f21-a7979e592b5f}" locklevel="0" colspan="1" rowspan="1" labelid="{b90a2267-0796-4c27-ba99-b18755b6c244}">
+                        <labels>
+                          <label description="Date de survenance" languagecode="1036" />
+                        </labels>
+                        <control id="training_datedesurvenance" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="training_datedesurvenance" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5f3ec5ba-c90d-41d8-b472-b43b035e7eae}" locklevel="0" colspan="1" rowspan="1" labelid="{02c6875c-80c4-49e0-88df-3207a532f4be}">
+                        <labels>
+                          <label description="Description" languagecode="1036" />
+                        </labels>
+                        <control id="training_description" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="training_description" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{424e20fe-c77e-4a29-a489-b7b6a23911d9}" locklevel="0" colspan="1" rowspan="1" labelid="{cd708d95-7865-49e9-8af0-b4f6b0ee38fd}">
+                        <labels>
+                          <label description="Montant estimé" languagecode="1036" />
+                        </labels>
+                        <control id="training_montantestime" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="training_montantestime" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="Statut" id="fff2bc8d-a067-44bf-809f-72fb6c2e0ef1" IsUserDefined="0" locklevel="0" showlabel="true" visible="false" labelid="{60eac155-c3cd-40a7-a820-ccfbe2b78c8d}">
+          <labels>
+            <label description="Statut" languagecode="1036" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="Statuts_section" id="c2856a75-5cd4-4fe2-bd5f-90e74d72de6e" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115" labelid="{cbaacc15-74de-425c-bc7d-830d223285ba}">
+                  <labels>
+                    <label description="Statuts" languagecode="1036" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{41edde4e-50cb-4488-9b49-2e4c15012295}" locklevel="0" colspan="1" rowspan="1" labelid="{4c0b1d9c-39a3-4ff4-8461-ed405a28c6ca}">
+                        <labels>
+                          <label description="Statut du sinistre" languagecode="1036" />
+                        </labels>
+                        <control id="training_statutdusinistre" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="training_statutdusinistre" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{46d2b13a-1113-43c4-9456-4938984eede9}" locklevel="0" colspan="1" rowspan="1" labelid="{c8bd4bda-053e-4ab7-9670-8b4f91e5dfc5}">
+                        <labels>
+                          <label description="Raison du statut" languagecode="1036" />
+                        </labels>
+                        <control id="statuscode" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="statuscode" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ca2be736-975d-40aa-bd2a-2df4814e16c4}" locklevel="0" colspan="1" rowspan="1" labelid="{6e6b7da4-7f3a-42b6-baca-025cbe239c2e}">
+                        <labels>
+                          <label description="Modifié le" languagecode="1036" />
+                        </labels>
+                        <control id="modifiedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="modifiedon" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{F8186995-E9F8-43F6-8BAF-F09627348DFA}" colspan="1" rowspan="1" labelid="{331e7062-6cff-46f6-afb8-d51a86fdce7b}">
+                        <labels>
+                          <label description="Propriétaire" languagecode="1036" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{2c7fdb2a-6559-491b-be5c-396475a6e002}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{b1a13490-1629-4e34-9310-f359e8244bb7}" showlabel="false" labelid="{d59784bc-d182-4442-830d-1c1ea1329715}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{a34af576-4926-4390-83d0-b2efd34ef54c}" showlabel="false" labelid="{d2d07f4b-3680-4be7-a542-80f58d64d2b2}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{47860e68-9b4e-4db3-bcae-394471c0b54c}" showlabel="false" labelid="{30a83791-2646-434c-8117-c823fa536aaa}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{253f183d-7808-4ccf-a14e-fbe572886688}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{b04dbcdd-7a12-49e3-847c-b00710646fee}" showlabel="false" labelid="{70c34224-a921-46e0-ba8e-7b3f0ffdded4}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{884db4b8-8211-4c32-bb7c-be085f9dae6b}" showlabel="false" labelid="{60c780b4-a45e-4693-bedc-2e03e18aa8ed}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+            <cell id="{1c42e427-ed67-4084-81fc-869df913b0bd}" showlabel="false" labelid="{6a29fd97-f91a-4370-88e3-bdda2d9383f5}">
+              <labels>
+                <label description="" languagecode="1036" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="2" FallbackForm="true">
+        <Role Id="{627090ff-40a3-4053-8790-584edc5be201}" />
+        <Role Id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Sinistre – Déclaration portail" languagecode="1036" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Formulaire pour cette entité." languagecode="1036" />
+    </Descriptions>
+  </systemform>
+</forms>

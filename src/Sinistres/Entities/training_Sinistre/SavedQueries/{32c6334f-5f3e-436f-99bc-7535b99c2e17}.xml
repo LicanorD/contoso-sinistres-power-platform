@@ -19,6 +19,8 @@
           <cell name="training_delaidepuisladeclaration" width="146" />
           <cell name="training_statutdusinistre" width="135" />
           <cell name="training_assurecontact" width="100" />
+          <cell name="training_analysedelagent" width="143" />
+          <cell name="training_prioriterecommandee" width="165" />
         </row>
       </grid>
     </layoutxml>
@@ -28,7 +30,6 @@
         <entity name="training_sinistre">
           <attribute name="training_sinistreid" />
           <attribute name="training_sinistrename" />
-          <order attribute="training_sinistrename" descending="false" />
           <filter type="and">
             <condition attribute="statecode" operator="eq" value="0" />
           </filter>
@@ -40,6 +41,9 @@
           <attribute name="training_statutdusinistre" />
           <attribute name="training_typedesinistre" />
           <attribute name="training_assurecontact" />
+          <attribute name="training_analysedelagent" />
+          <attribute name="training_prioriterecommandee" />
+          <order attribute="training_datededeclaration" descending="true" />
         </entity>
       </fetch>
     </fetchxml>

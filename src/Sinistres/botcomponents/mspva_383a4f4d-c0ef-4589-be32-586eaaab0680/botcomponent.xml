@@ -1,0 +1,12 @@
+<botcomponent schemaname="mspva_383a4f4d-c0ef-4589-be32-586eaaab0680">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Évaluer Analyste Sinistres Contoso</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Évaluer Analyste Sinistres Contoso</name>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

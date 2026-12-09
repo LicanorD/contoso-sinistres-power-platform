@@ -1,0 +1,31 @@
+<powerpagecomponent powerpagecomponentid="3729c86e-8deb-437c-9bc4-4a321dd73839">
+  <content>{
+  "filecontent": null,
+  "entityname": "Echange - Assuré",
+  "entitylogicalname": "training_echange",
+  "scope": 756150001,
+  "append": true,
+  "appendto": false,
+  "delete": false,
+  "read": true,
+  "create": true,
+  "write": false,
+  "parentrelationship": null,
+  "parententitypermission": null,
+  "contactrelationship": "training_Echange_Contact_Contact",
+  "accountrelationship": null,
+  "childTablePermissions": [],
+  "adx_entitypermission_webrole": [
+    "c4b44252-0fe4-f111-84e8-6045bd1ace1d"
+  ],
+  "permissionfetchxml": null
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Echange - Assuré</name>
+  <powerpagecomponenttype>18</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

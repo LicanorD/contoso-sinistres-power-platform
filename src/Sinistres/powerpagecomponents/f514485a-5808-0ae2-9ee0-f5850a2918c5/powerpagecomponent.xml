@@ -1,0 +1,19 @@
+<powerpagecomponent powerpagecomponentid="f514485a-5808-0ae2-9ee0-f5850a2918c5">
+  <content>{
+  "filecontent": null,
+  "type": 756150000,
+  "display_name": "Site name",
+  "value": "Contoso Assurances"
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Site name</name>
+  <powerpagecomponenttype>7</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <powerpagesitelanguageid>
+    <powerpagesitelanguageid>a8981271-3373-4b0d-80db-f76badadf4d6</powerpagesitelanguageid>
+  </powerpagesitelanguageid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -1,0 +1,11 @@
+<powerpagecomponent powerpagecomponentid="33f50050-b84a-4125-aacf-05dae3e6e1c4">
+  <content>{"description":"Paramètre du site qui contrôle la profondeur de la hiérarchie des pages web qui est clonée dans une langue prise en charge nouvellement ajoutée. Les jeux de liens web et les extraits de contenu sont clonés dans la langue nouvellement ajoutée lorsque les pages web sont clonées.","value":"3"}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>MultiLanguage/MaximumDepthToClone</name>
+  <powerpagecomponenttype>9</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

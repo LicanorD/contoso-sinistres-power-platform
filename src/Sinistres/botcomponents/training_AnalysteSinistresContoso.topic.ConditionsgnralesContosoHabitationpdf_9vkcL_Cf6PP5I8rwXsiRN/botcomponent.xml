@@ -1,0 +1,11 @@
+<botcomponent schemaname="training_AnalysteSinistresContoso.topic.ConditionsgnralesContosoHabitationpdf_9vkcL_Cf6PP5I8rwXsiRN">
+  <componenttype>16</componenttype>
+  <description>Conditions générales du contrat Contoso Habitation. Contient, pour chaque type de sinistre (dégât des eaux, vol, incendie, bris de glace, catastrophe naturelle, responsabilité civile) : les garanties et plafonds (art. 3), les exclusions (art. 4), les délais de déclaration (art. 5), les pièces justificatives à fournir (art. 6), la franchise (art. 7), les cas d'expertise obligatoire (art. 8) et les étapes de traitement (art. 9). À consulter pour vérifier un délai de déclaration, lister les pièces manquantes, repérer une exclusion ou un plafond dépassé, et citer l'article concerné.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Conditions générales Contoso Habitation.pdf</name>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

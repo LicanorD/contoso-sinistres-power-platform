@@ -1,0 +1,10 @@
+<botcomponent schemaname="training_AnalysteSinistresContoso.topic.Demandehorsprimtre">
+  <componenttype>9</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Demande hors périmètre</name>
+  <parentbotid>
+    <schemaname>training_AnalysteSinistresContoso</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,22 @@
+<powerpagecomponent powerpagecomponentid="21033f7b-6544-a3ee-c92d-4d137b0a40c7">
+  <content>{
+  "filecontent": null,
+  "displayorder": 6,
+  "weblinksetid": "b6824b4f-6a01-4f99-aa4a-35c121802dd1",
+  "pageid": "f8a47c99-3d0b-0af2-01c5-89f9fbf4e749",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "displaypagevalidation": false,
+  "displayimageonly": false,
+  "displaypagechildlinks": false,
+  "openinnewwindow": false,
+  "robotsfollowlink": true
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Ecrire à mon gestionnaire-deleted</name>
+  <powerpagecomponenttype>5</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>1</statecode>
+  <statuscode>2</statuscode>
+</powerpagecomponent>

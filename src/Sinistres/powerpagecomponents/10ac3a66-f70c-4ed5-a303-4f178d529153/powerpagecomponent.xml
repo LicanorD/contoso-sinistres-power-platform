@@ -1,0 +1,31 @@
+<powerpagecomponent powerpagecomponentid="10ac3a66-f70c-4ed5-a303-4f178d529153">
+  <content>{
+  "filecontent": null,
+  "entityname": "Assuré – Sinistres",
+  "entitylogicalname": "training_sinistre",
+  "scope": 756150001,
+  "append": true,
+  "appendto": true,
+  "delete": false,
+  "read": true,
+  "create": true,
+  "write": false,
+  "parentrelationship": null,
+  "parententitypermission": null,
+  "contactrelationship": "training_sinistre_assurecontact_contact",
+  "accountrelationship": null,
+  "childTablePermissions": [],
+  "adx_entitypermission_webrole": [
+    "c4b44252-0fe4-f111-84e8-6045bd1ace1d"
+  ],
+  "permissionfetchxml": null
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Assuré – Sinistres</name>
+  <powerpagecomponenttype>18</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

@@ -7,7 +7,6 @@
     <RolePrivilege name="prvAppendNewProcess" level="Global" />
     <RolePrivilege name="prvAppendToAsyncOperation" level="Basic" />
     <RolePrivilege name="prvAppendToNewProcess" level="Global" />
-    <RolePrivilege name="prvAppendTotraining_Contact" level="Global" />
     <RolePrivilege name="prvAppendTotraining_Contrat" level="Global" />
     <RolePrivilege name="prvAppendTotraining_Echange" level="Global" />
     <RolePrivilege name="prvAppendTotraining_Sinistre" level="Global" />
@@ -15,7 +14,6 @@
     <RolePrivilege name="prvAppendToTranslationProcess" level="Global" />
     <RolePrivilege name="prvAppendToWorkflow" level="Global" />
     <RolePrivilege name="prvAppendToWorkflowSession" level="Basic" />
-    <RolePrivilege name="prvAppendtraining_Contact" level="Global" />
     <RolePrivilege name="prvAppendtraining_Contrat" level="Global" />
     <RolePrivilege name="prvAppendtraining_Echange" level="Global" />
     <RolePrivilege name="prvAppendtraining_Sinistre" level="Global" />
@@ -80,7 +78,6 @@
     <RolePrivilege name="prvReadSystemForm" level="Global" />
     <RolePrivilege name="prvReadTeam" level="Global" />
     <RolePrivilege name="prvReadTraceLog" level="Global" />
-    <RolePrivilege name="prvReadtraining_Contact" level="Global" />
     <RolePrivilege name="prvReadtraining_Contrat" level="Global" />
     <RolePrivilege name="prvReadtraining_Echange" level="Global" />
     <RolePrivilege name="prvReadtraining_Sinistre" level="Global" />
@@ -103,7 +100,6 @@
     <RolePrivilege name="prvWriteAsyncOperation" level="Basic" />
     <RolePrivilege name="prvWriteNewProcess" level="Global" />
     <RolePrivilege name="prvWriteSharePointData" level="Global" />
-    <RolePrivilege name="prvWritetraining_Contact" level="Global" />
     <RolePrivilege name="prvWritetraining_Contrat" level="Global" />
     <RolePrivilege name="prvWritetraining_Echange" level="Global" />
     <RolePrivilege name="prvWritetraining_Sinistre" level="Global" />

@@ -1,0 +1,209 @@
+kind: AdaptiveDialog
+inputs:
+  - kind: AutomaticTaskInput
+    propertyName: NumeroSinistre
+    description: Numéro du sinistre, à extraire du message de l'utilisateur
+    shouldPromptUser: true
+
+modelDescription: "Analyse un sinistre Contoso à partir de son numéro (format S-0000) : priorité, délai, pièces manquantes, prochaine action, brouillon pour l'assuré, puis enregistrement de l'analyse."
+beginDialog:
+  kind: OnRecognizedIntent
+  id: main
+  intent: {}
+  actions:
+    - kind: ConditionGroup
+      id: conditionGroup_rTvSDU
+      conditions:
+        - id: conditionItem_IXvEcY
+          condition: =Topic.NumeroSinistre <> Blank()
+
+      elseActions:
+        - kind: SendActivity
+          id: sendActivity_B5oOxr
+          activity: Je n'ai pas trouvé le numéro {Topic.NumeroSinistre} dans votre dernier message. Indiquez le numéro du sinistre à analyser (format S-0000).
+
+        - kind: CancelAllDialogs
+          id: JwWkmu
+
+    - kind: InvokeFlowAction
+      id: invokeFlowAction_8VWl5P
+      input:
+        binding:
+          text: =Topic.NumeroSinistre
+
+      output:
+        binding:
+          dossiersinistre: Topic.DossierSinistre
+
+      flowId: 8a90e4c5-6b12-4a18-89c4-5ff582818d2c
+
+    - kind: ConditionGroup
+      id: conditionGroup_JPZ0rH
+      conditions:
+        - id: conditionItem_yDc5qo
+          condition: =Topic.DossierSinistre = "Sinistre introuvable"
+          actions:
+            - kind: SendActivity
+              id: sendActivity_H0xdNM
+              activity: Le sinistre {Topic.NumeroSinistre} est introuvable. Vérifiez le numéro.
+
+            - kind: CancelAllDialogs
+              id: UQyTh7
+
+      elseActions:
+        - kind: SearchAndSummarizeContent
+          id: UgNaC0
+          variable: Topic.Analyse
+          userInput: |-
+            ="Analyse uniquement le dossier fourni à la fin de ces instructions. Ignore les dossiers et numéros mentionnés plus tôt dans la conversation.
+
+            Analyse le dossier de sinistre fourni dans les instructions en appliquant la grille de priorisation et les conditions générales Contoso"
+          additionalInstructions: |-
+            Tu es l'analyste sinistres de Contoso. Tu reçois un dossier de sinistre. Applique uniquement les règles ci-dessous et les documents Contoso trouvés, cite le numéro de règle et l'article. Ne demande jamais d'information à l'utilisateur. Commence ta réponse exactement par Priorité : P1, Priorité : P2 ou Priorité : P3, sans mise en forme.
+
+            GRILLE (dans l'ordre, première règle qui s'applique)
+            P1-1 Catastrophe naturelle. P1-2 Incendie. P1-3 Dégât des eaux avec fuite active, logement inhabitable ou électricité touchée. P1-4 Responsabilité civile avec personne blessée. P1-5 Montant estimé ≥ 10 000 €.
+            P2-1 Vol. P2-2 Responsabilité civile sans blessé. P2-3 Dégât des eaux (autres cas). P2-4 Montant entre 1 500 € et 9 999 €.
+            P3-1 Bris de glace et montant < 1 500 €. P3-2 Autre sinistre avec montant < 1 500 €.
+            Aucune règle : P2 et signalement S-3.
+
+            SIGNALEMENTS (s'ajoutent, ne changent pas la priorité)
+            S-1 délai de déclaration dépassé. S-2 pièces manquantes. S-3 information absente. S-4 exclusion possible. S-5 montant au-dessus du plafond. S-6 statut différent de Déclaré.
+
+            CONDITIONS GÉNÉRALES (essentiel)
+            Art. 3 Plafonds : dégât des eaux 30 000 €, vol 15 000 €, incendie 150 000 €, bris de glace 3 000 €, catastrophe naturelle 150 000 €.
+            Art. 4.2 Exclusions : vol sans effraction (porte ou fenêtre laissée ouverte) ; dégât des eaux par défaut d'entretien signalé ; bris de glace : rayures, vérandas non déclarées ; RC : dommages à la famille de l'assuré. Une exclusion est seulement possible, à confirmer par le gestionnaire.
+            Art. 5 Délais : vol 2 jours ; catastrophe naturelle 30 jours après la publication de l'arrêté (date de l'arrêté absente du dossier : S-3) ; autres types 5 jours. Un retard est à apprécier par le gestionnaire.
+            Art. 6 Pièces : dégât des eaux : photos, constat amiable si voisin concerné, facture de recherche de fuite, justificatifs des biens. Vol : récépissé de plainte, liste des biens volés, factures ou photos des biens, photos de l'effraction, facture de réparation. Incendie : photos, rapport des pompiers s'ils sont intervenus, liste et justificatifs des biens. Bris de glace : photos, devis ou facture. Catastrophe naturelle : photos, référence de l'arrêté, liste et justificatifs des biens. RC : réclamation du tiers, photos, coordonnées du tiers, certificat médical si blessure.
+            Art. 8 Expertise obligatoire si montant > 5 000 €, et pour tout incendie ou catastrophe naturelle.
+
+            PROCHAINE ACTION
+            P1 : appeler l'assuré dans la journée, passer en Instruction. P2 : demander les pièces sous 2 jours ouvrés, passer en Instruction. P3 : demander les pièces manquantes, instruction simplifiée. Expertise obligatoire : missionner un expert.
+
+            BROUILLON POUR L'ASSURÉ
+            Vouvoiement, demande uniquement les pièces manquantes, sans mentionner la priorité ni les règles internes.
+            Ne demande que les pièces cohérentes avec la description du sinistre (par exemple, pas de photos d'effraction s'il n'y en a pas eu).
+
+            LIMITES
+            Ne décide jamais d'une indemnisation, d'un refus, d'un montant ou d'une clôture.
+
+            Dossier à analyser :{Topic.DossierSinistre}
+          fileSearchDataSource:
+            searchFilesMode:
+              kind: DoNotSearchFiles
+
+          knowledgeSources:
+            kind: SearchSpecificKnowledgeSources
+            knowledgeSources:
+              - training_AnalysteSinistresContoso.topic.GrilledepriorisationdessinistresContosopdf_VoLfSiwDtO1lnCrBw
+              - training_AnalysteSinistresContoso.topic.ConditionsgnralesContosoHabitationpdf_9vkcL_Cf6PP5I8rwXsiRN
+
+        - kind: ConditionGroup
+          id: conditionGroup_mbLBlR
+          conditions:
+            - id: conditionItem_OhLCub
+              condition: =IsBlank(Topic.Analyse)
+              actions:
+                - kind: SearchAndSummarizeContent
+                  id: vRUg0Q
+                  variable: Topic.Analyse
+                  userInput: |-
+                    ="Analyse uniquement le dossier fourni à la fin de ces instructions. Ignore les dossiers et numéros mentionnés plus tôt dans la conversation.
+                    Analyse le dossier de sinistre fourni dans les instructions en appliquant la grille de priorisation et les conditions générales Contoso"
+                  additionalInstructions: |-
+                    Tu es l'analyste sinistres de Contoso. Tu reçois un dossier de sinistre. Applique uniquement les règles ci-dessous et les documents Contoso trouvés, cite le numéro de règle et l'article. Ne demande jamais d'information à l'utilisateur. Commence ta réponse exactement par Priorité : P1, Priorité : P2 ou Priorité : P3, sans mise en forme.
+
+                    GRILLE (dans l'ordre, première règle qui s'applique)
+                    P1-1 Catastrophe naturelle. P1-2 Incendie. P1-3 Dégât des eaux avec fuite active, logement inhabitable ou électricité touchée. P1-4 Responsabilité civile avec personne blessée. P1-5 Montant estimé ≥ 10 000 €.
+                    P2-1 Vol. P2-2 Responsabilité civile sans blessé. P2-3 Dégât des eaux (autres cas). P2-4 Montant entre 1 500 € et 9 999 €.
+                    P3-1 Bris de glace et montant < 1 500 €. P3-2 Autre sinistre avec montant < 1 500 €.
+                    Aucune règle : P2 et signalement S-3.
+
+                    SIGNALEMENTS (s'ajoutent, ne changent pas la priorité)
+                    S-1 délai de déclaration dépassé. S-2 pièces manquantes. S-3 information absente. S-4 exclusion possible. S-5 montant au-dessus du plafond. S-6 statut différent de Déclaré.
+
+                    CONDITIONS GÉNÉRALES (essentiel)
+                    Art. 3 Plafonds : dégât des eaux 30 000 €, vol 15 000 €, incendie 150 000 €, bris de glace 3 000 €, catastrophe naturelle 150 000 €.
+                    Art. 4.2 Exclusions : vol sans effraction (porte ou fenêtre laissée ouverte) ; dégât des eaux par défaut d'entretien signalé ; bris de glace : rayures, vérandas non déclarées ; RC : dommages à la famille de l'assuré. Une exclusion est seulement possible, à confirmer par le gestionnaire.
+                    Art. 5 Délais : vol 2 jours ; catastrophe naturelle 30 jours après la publication de l'arrêté (date de l'arrêté absente du dossier : S-3) ; autres types 5 jours. Un retard est à apprécier par le gestionnaire.
+                    Art. 6 Pièces : dégât des eaux : photos, constat amiable si voisin concerné, facture de recherche de fuite, justificatifs des biens. Vol : récépissé de plainte, liste des biens volés, factures ou photos des biens, photos de l'effraction, facture de réparation. Incendie : photos, rapport des pompiers s'ils sont intervenus, liste et justificatifs des biens. Bris de glace : photos, devis ou facture. Catastrophe naturelle : photos, référence de l'arrêté, liste et justificatifs des biens. RC : réclamation du tiers, photos, coordonnées du tiers, certificat médical si blessure.
+                    Art. 8 Expertise obligatoire si montant > 5 000 €, et pour tout incendie ou catastrophe naturelle.
+
+                    PROCHAINE ACTION
+                    P1 : appeler l'assuré dans la journée, passer en Instruction. P2 : demander les pièces sous 2 jours ouvrés, passer en Instruction. P3 : demander les pièces manquantes, instruction simplifiée. Expertise obligatoire : missionner un expert.
+
+                    BROUILLON POUR L'ASSURÉ
+                    Vouvoiement, demande uniquement les pièces manquantes, sans mentionner la priorité ni les règles internes.
+                    Ne demande que les pièces cohérentes avec la description du sinistre (par exemple, pas de photos d'effraction s'il n'y en a pas eu).
+
+                    LIMITES
+                    Ne décide jamais d'une indemnisation, d'un refus, d'un montant ou d'une clôture.
+
+                    Dossier à analyser :{Topic.DossierSinistre}
+                  fileSearchDataSource:
+                    searchFilesMode:
+                      kind: DoNotSearchFiles
+
+                  knowledgeSources:
+                    kind: SearchSpecificKnowledgeSources
+                    knowledgeSources:
+                      - training_AnalysteSinistresContoso.topic.GrilledepriorisationdessinistresContosopdf_VoLfSiwDtO1lnCrBw
+                      - training_AnalysteSinistresContoso.topic.ConditionsgnralesContosoHabitationpdf_9vkcL_Cf6PP5I8rwXsiRN
+
+                - kind: ConditionGroup
+                  id: conditionGroup_smFyQY
+                  conditions:
+                    - id: conditionItem_TtZXGN
+                      condition: false
+                      actions:
+                        - kind: SendActivity
+                          id: sendActivity_1pWScC
+                          activity: L'analyse n'a pas pu être produite. Rien n'a été enregistré. Réessayez dans un instant.
+
+                        - kind: CancelAllDialogs
+                          id: vBoSj0
+
+        - kind: SetVariable
+          id: setVariable_5L9LX3
+          variable: Topic.Priorite
+          value: "=If(StartsWith(Topic.Analyse, \"Priorité : P1\"), \"P1\", If(StartsWith(Topic.Analyse, \"Priorité : P2\"), \"P2\", If(StartsWith(Topic.Analyse, \"Priorité : P3\"), \"P3\", \"\")))"
+
+        - kind: ConditionGroup
+          id: conditionGroup_lhHaOp
+          conditions:
+            - id: conditionItem_nyHk2w
+              condition: =IsBlank(Topic.Priorite)
+              actions:
+                - kind: SendActivity
+                  id: sendActivity_9HX6mt
+                  activity: L'analyse n'a pas pu être produite correctement. Rien n'a été enregistré.
+
+                - kind: CancelAllDialogs
+                  id: fgfMft
+
+        - kind: InvokeFlowAction
+          id: invokeFlowAction_gxnWly
+          input:
+            binding:
+              text: =Topic.NumeroSinistre
+              text_1: =Topic.Priorite
+              text_2: =Topic.Analyse
+
+          output:
+            binding:
+              message: Topic.Message
+
+          flowId: 007cfa88-48e1-c8f3-81d7-33da917f4df2
+
+        - kind: SendActivity
+          id: sendActivity_L3rf5I
+          activity: "{\"✅ Analyse enregistrée dans le dossier \" & Topic.NumeroSinistre & \". Priorité recommandée : \" & Topic.Priorite & \", à valider par le gestionnaire. Aucun message n'a été envoyé à l'assuré.\"}"
+
+inputType:
+  properties:
+    NumeroSinistre:
+      displayName: NumeroSinistre
+      description: Numéro du sinistre, à extraire du message de l'utilisateur
+      type: String
+
+outputType: {}

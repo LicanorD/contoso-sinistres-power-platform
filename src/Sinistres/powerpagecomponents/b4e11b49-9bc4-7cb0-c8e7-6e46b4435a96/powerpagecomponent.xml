@@ -1,0 +1,46 @@
+<powerpagecomponent powerpagecomponentid="b4e11b49-9bc4-7cb0-c8e7-6e46b4435a96">
+  <content>{
+  "filecontent": null,
+  "displayorder": 5,
+  "customcss": "",
+  "customjavascript": "",
+  "pagetemplateid": "fbeda3cc-ff06-44f0-9032-4a0b79f71e11",
+  "parentpageid": "769172aa-9dd2-40f8-964d-1fbc90cf73ef",
+  "partialurl": "Détail-Sinistre",
+  "isroot": false,
+  "rootwebpageid": "2b0823ef-cde3-cef4-d8bd-ef7ae51a6391",
+  "title": "Détail Sinistre",
+  "summary": "&lt;p&gt;Il s’agit d’un exemple de page d’arrivée conçu comme point de départ pour votre site web.&lt;/p&gt;",
+  "copy": "&lt;div data-component-theme=\"portalThemeColor1\" class=\"row sectionBlockLayout sec-1\" style=\"padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;\"&gt;\n  &lt;div class=\"container\" style=\"display: flex; flex-wrap: wrap; width: 100%;\"&gt;\n    &lt;div class=\"col-md-12 columnBlockLayout\" style=\"min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 56px 40px;\"&gt;\n      &lt;span style=\"font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); font-weight: 600; display: block; margin-bottom: 10px;\"&gt;Détail du sinistre&lt;/span&gt;\n      &lt;h1 style=\"font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; color: #fff; margin-bottom: 12px;\"&gt;Informations Complètes&lt;/h1&gt;\n      &lt;p style=\"color: rgba(255,255,255,0.85); font-size: 1.05rem; max-width: 520px; line-height: 1.7;\"&gt;Consultez les informations détaillées du sinistre sélectionné pour un suivi précis et efficace.&lt;/p&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"row sectionBlockLayout text-start\" style=\"display: flex; flex-wrap: wrap; margin: 0px; min-height: auto; padding: 8px;\"&gt;\n  &lt;div class=\"container\" style=\"padding: 0px; display: flex; flex-wrap: wrap;\"&gt;&lt;div class=\"col-lg-12 columnBlockLayout\" style=\"flex-grow: 1; display: flex; flex-direction: column; min-width: 250px;\"&gt;{% entityform name: 'Informations' %}&lt;/div&gt;&lt;/div&gt;\n&lt;/div&gt;\n",
+  "publishingstateid": "804b4223-fd5d-4791-9058-d62f63de8ff3",
+  "enablerating": false,
+  "enabletracking": false,
+  "excludefromsearch": false,
+  "hiddenfromsitemap": true,
+  "sharedpageconfiguration": false
+}</content>
+  <iscustomizable>1</iscustomizable>
+  <name>Détail Sinistre</name>
+  <powerpagecomponenttype>2</powerpagecomponenttype>
+  <powerpagesiteid>
+    <powerpagesiteid>7ffc862e-2704-4501-af0d-b4a44e63d953</powerpagesiteid>
+  </powerpagesiteid>
+  <powerpagesitelanguageid>
+    <powerpagesitelanguageid>a8981271-3373-4b0d-80db-f76badadf4d6</powerpagesitelanguageid>
+  </powerpagesitelanguageid>
+  <searchcontent>Détail Sinistre&lt;div data-component-theme="portalThemeColor1" class="row sectionBlockLayout sec-1" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto;"&gt;
+  &lt;div class="container" style="display: flex; flex-wrap: wrap; width: 100%;"&gt;
+    &lt;div class="col-md-12 columnBlockLayout" style="min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 56px 40px;"&gt;
+      &lt;span style="font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); font-weight: 600; display: block; margin-bottom: 10px;"&gt;Détail du sinistre&lt;/span&gt;
+      &lt;h1 style="font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; color: #fff; margin-bottom: 12px;"&gt;Informations Complètes&lt;/h1&gt;
+      &lt;p style="color: rgba(255,255,255,0.85); font-size: 1.05rem; max-width: 520px; line-height: 1.7;"&gt;Consultez les informations détaillées du sinistre sélectionné pour un suivi précis et efficace.&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="row sectionBlockLayout text-start" style="display: flex; flex-wrap: wrap; margin: 0px; min-height: auto; padding: 8px;"&gt;
+  &lt;div class="container" style="padding: 0px; display: flex; flex-wrap: wrap;"&gt;&lt;div class="col-lg-12 columnBlockLayout" style="flex-grow: 1; display: flex; flex-direction: column; min-width: 250px;"&gt;{% entityform name: 'Informations' %}&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+Détail Sinistre</searchcontent>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</powerpagecomponent>

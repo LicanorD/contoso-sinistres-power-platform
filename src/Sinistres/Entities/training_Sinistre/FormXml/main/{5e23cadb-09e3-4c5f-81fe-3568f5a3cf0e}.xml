@@ -36,6 +36,14 @@
                       </cell>
                     </row>
                     <row>
+                      <cell id="{6abd4722-f96f-4733-96be-b1a4528ee945}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Assuré" languagecode="1036" />
+                        </labels>
+                        <control id="training_assurecontact" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="training_assurecontact" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
                       <cell id="{ab6b0343-00fe-4079-9422-49d27f934334}" locklevel="0" colspan="1" rowspan="1">
                         <labels>
                           <label description="Numéro de sinistre" languagecode="1036" />
@@ -81,6 +89,22 @@
                           <label description="Délai depuis la déclaration" languagecode="1036" />
                         </labels>
                         <control id="training_delaidepuisladeclaration" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="training_delaidepuisladeclaration" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6c6e9e47-0f88-425e-975c-88e46289d348}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Analyse de l'agent" languagecode="1036" />
+                        </labels>
+                        <control id="training_analysedelagent" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="training_analysedelagent" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7661dea7-89c0-4cf5-8bb6-00b861b9fa56}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Priorité recommandée" languagecode="1036" />
+                        </labels>
+                        <control id="training_prioriterecommandee" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="training_prioriterecommandee" disabled="false" />
                       </cell>
                     </row>
                   </rows>

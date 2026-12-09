@@ -1,0 +1,160 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "training_SinistresDataverse"
+        },
+        "runtimeSource": "embedded"
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "metadata": {
+        "defaultToEmbeddedConnections": true
+      },
+      "parameters": {
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        },
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        }
+      },
+      "triggers": {
+        "manual": {
+          "type": "Request",
+          "kind": "Skills",
+          "inputs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "description": "Numéro du sinistre au format S-0000 (lettre S, tiret, 4 chiffres). Extrais-le directement du message de l'utilisateur s'il y figure ; ne le demande que s'il est absent.",
+                  "title": "NumeroSinistre",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                }
+              },
+              "required": [
+                "text"
+              ]
+            }
+          },
+          "metadata": {
+            "operationMetadataId": "b8f61c18-7224-4f8a-9c5f-72fbce5df764"
+          }
+        }
+      },
+      "actions": {
+        "Lister_les_lignes": {
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "entityName": "training_sinistres",
+              "$filter": "training_sinistrename eq '@{triggerBody()?['text']}'"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+              "operationId": "ListRecords",
+              "connectionName": "shared_commondataserviceforapps"
+            }
+          },
+          "runAfter": {
+            "Initialiser_la_variable": [
+              "Succeeded"
+            ]
+          }
+        },
+        "Condition": {
+          "type": "If",
+          "expression": {
+            "and": [
+              {
+                "equals": [
+                  "@greater(length(outputs('Lister_les_lignes')?['body/value']), 0)",
+                  true
+                ]
+              }
+            ]
+          },
+          "actions": {
+            "Définir_une_variable": {
+              "type": "SetVariable",
+              "inputs": {
+                "name": "Resultat",
+                "value": "@concat(\r\n'Numéro : ', outputs('Lister_les_lignes')?['body/value'][0]?['training_sinistrename'], decodeUriComponent('%0A'),\r\n'Type : ', coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['_training_typedesinistre_value@OData.Community.Display.V1.FormattedValue'], 'non renseigné'), decodeUriComponent('%0A'),\r\n'Date de survenance : ', coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['training_datedesurvenance@OData.Community.Display.V1.FormattedValue'], 'non renseignée'), decodeUriComponent('%0A'),\r\n'Date de déclaration : ', coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['training_datededeclaration@OData.Community.Display.V1.FormattedValue'], 'non renseignée'), decodeUriComponent('%0A'),\r\n'Délai de déclaration (jours entre survenance et déclaration) : ', if(or(empty(outputs('Lister_les_lignes')?['body/value'][0]?['training_datedesurvenance']), empty(outputs('Lister_les_lignes')?['body/value'][0]?['training_datededeclaration'])), 'non calculable (date manquante)', string(div(sub(ticks(convertFromUtc(outputs('Lister_les_lignes')?['body/value'][0]?['training_datededeclaration'], 'Romance Standard Time', 'yyyy-MM-dd')), ticks(convertFromUtc(outputs('Lister_les_lignes')?['body/value'][0]?['training_datedesurvenance'], 'Romance Standard Time', 'yyyy-MM-dd'))), 864000000000))), decodeUriComponent('%0A'),\r\n'Jours écoulés depuis la déclaration : ', string(coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['training_delaidepuisladeclaration'], 'non calculé')), decodeUriComponent('%0A'),\r\n'Montant estimé : ', coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['training_montantestime@OData.Community.Display.V1.FormattedValue'], 'non renseigné'), decodeUriComponent('%0A'),\r\n'Statut : ', coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['training_statutdusinistre@OData.Community.Display.V1.FormattedValue'], 'non renseigné'), decodeUriComponent('%0A'),\r\n'Assuré : ', coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['_training_assurecontact_value@OData.Community.Display.V1.FormattedValue'], 'non renseigné'), decodeUriComponent('%0A'),\r\n'Contrat : ', coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['_training_contrat_value@OData.Community.Display.V1.FormattedValue'], 'non renseigné'), decodeUriComponent('%0A'),\r\n'Description : ', coalesce(outputs('Lister_les_lignes')?['body/value'][0]?['training_description'], 'aucune')\r\n)"
+              }
+            }
+          },
+          "else": {
+            "actions": {
+              "Définir_une_variable_1": {
+                "type": "SetVariable",
+                "inputs": {
+                  "name": "Resultat",
+                  "value": "@string('Sinistre introuvable')"
+                }
+              }
+            }
+          },
+          "runAfter": {
+            "Lister_les_lignes": [
+              "Succeeded"
+            ]
+          }
+        },
+        "Initialiser_la_variable": {
+          "type": "InitializeVariable",
+          "inputs": {
+            "variables": [
+              {
+                "name": "Resultat",
+                "type": "string"
+              }
+            ]
+          },
+          "runAfter": {}
+        },
+        "Répondre_à_l’assistant": {
+          "type": "Response",
+          "kind": "Skills",
+          "inputs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "dossiersinistre": {
+                  "title": "DossierSinistre",
+                  "description": "",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                }
+              },
+              "additionalProperties": {}
+            },
+            "statusCode": 200,
+            "body": {
+              "dossiersinistre": "@{variables('Resultat')}"
+            }
+          },
+          "runAfter": {
+            "Condition": [
+              "Succeeded"
+            ]
+          }
+        }
+      },
+      "outputs": {}
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}
