@@ -1,20 +1,20 @@
 
 $presetThemeId: f21551a1-7244-432f-ad88-220609e070d3;
-$isModified: true;
+
 
 $name: GREY;
 
-$color1: #1B3A5C;
+$color1: #B6B4B2;
 $color2: #605E5C;
 $color3: #F3F2F1;
-$color4: #0B6E7A;
+$color4: #323130;
 $color5: #F8F8F8;
 $color6: #5C5A58;
-$color7: #F4F7FA;
-$color8: #FFFFFF;
+$color7: #FFFFFF;
+$color8: #000000;
 $color9: #191817;
-$color10: #496ead;
-$color11: #1B3A5C;
+$color10: ;
+$color11: ;
 $color12: ;
 
 $primaryColor: $color2;

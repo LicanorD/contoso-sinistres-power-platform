@@ -1,1 +1,19 @@
-{}
+adx_entityform:
+- RecordId: 0dfab1b8-52b3-4e6d-ab24-cbbb540cdd76
+  DisplayName: Copilot Déclaration de Sinistre 448f
+  CheckSum: 
+  IsDeleted: true
+adx_sitesetting:
+- RecordId: 3a755d0c-3aa5-4044-a493-23fe38847c06
+  DisplayName: Forms/0dfab1b8-52b3-4e6d-ab24-cbbb540cdd76/EnableGenAIFormsAssistant
+  CheckSum: 
+  IsDeleted: true
+annotation:
+- RecordId: e56ba7d5-0ee4-f111-84e8-6045bd1ace1d
+  DisplayName: GREY%20(1)
+  CheckSum: 
+  IsDeleted: true
+- RecordId: eb6ba7d5-0ee4-f111-84e8-6045bd1ace1d
+  DisplayName: portalbasictheme.css
+  CheckSum: 
+  IsDeleted: true

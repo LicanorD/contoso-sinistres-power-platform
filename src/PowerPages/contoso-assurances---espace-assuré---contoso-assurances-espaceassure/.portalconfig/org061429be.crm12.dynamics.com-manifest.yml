@@ -51,7 +51,7 @@ adx_entityform:
 - RecordId: 0dfab1b8-52b3-4e6d-ab24-cbbb540cdd76
   DisplayName: Copilot Déclaration de Sinistre 448f
   CheckSum: 08df4bc24266f8f85794bf61b36d9b73b8c1b1ab145eb2bf866614ffff045ec0
-  IsDeleted: false
+  IsDeleted: true
 - RecordId: 77cae833-44ee-f111-84ea-00224838d660
   DisplayName: Echange - Assuré
   CheckSum: 1a21026eafaf6a82bc4e160f62dc55b4fbcb1353414ca87f5ac1f4519d787915
@@ -248,7 +248,7 @@ adx_sitesetting:
 - RecordId: 3a755d0c-3aa5-4044-a493-23fe38847c06
   DisplayName: Forms/0dfab1b8-52b3-4e6d-ab24-cbbb540cdd76/EnableGenAIFormsAssistant
   CheckSum: bf699df0b6bbedb842324fe671c2640e7542c587b5bfd83276c25092cd1d1c32
-  IsDeleted: false
+  IsDeleted: true
 - RecordId: 3bdc3b65-eee3-f111-84e8-6045bd1ace1d
   DisplayName: Authentication/OpenIdConnect/AzureAD/Caption
   CheckSum: 0440100be9c518e50c5ed03d8961558cfecee71be2fa68afb66f2ddad4de596e
@@ -436,7 +436,7 @@ adx_webfile:
   IsDeleted: false
 - RecordId: 2f6874b7-9696-03ac-cabc-7aaeb5d81db8
   DisplayName: GREY (1)
-  CheckSum: 18e10cfff590320d692da0a0fb3bea842d59114fc82734f55b6f723b7182cdc5
+  CheckSum: 15c6864b07bd884b0c4b5ff4a9faf1bc4b549136389857745c411073cf76a49c
   IsDeleted: false
 - RecordId: 331e5be9-5624-4023-a6a5-213c4fa9956d
   DisplayName: Sinistre-2.jpg
@@ -472,7 +472,7 @@ adx_webfile:
   IsDeleted: false
 - RecordId: a77536ef-3f70-4084-8869-2894ec74dcab
   DisplayName: portalbasictheme.css
-  CheckSum: 30aa1de34ac7d046e38657caeb25395fbcc0fd2a8ed77294fba7e7c8d6d60e26
+  CheckSum: bbd4da26eb576b344a20f47b7e59c61c85ba98a515f4f9fc7c6375ed7d45f231
   IsDeleted: false
 - RecordId: aaf8de09-3ef6-4a20-8449-a5ba7eb44736
   DisplayName: bootstrap.min.css
@@ -778,6 +778,14 @@ adx_webtemplate:
   CheckSum: 9e52f2b6dfa410d2ca323ee3f61aa1f1f30b09bb8a0c130dc90308e6c979427a
   IsDeleted: false
 annotation:
+- RecordId: 2b8f2e1e-77f4-f111-a5ed-00224838d660
+  DisplayName: GREY%20(1)
+  CheckSum: 0746b2ff63397cd1d91781a12a861a7d6a41b4a41f4595ed8352cbd200c45121
+  IsDeleted: false
+- RecordId: 4bc1f429-77f4-f111-a5ed-00224838d660
+  DisplayName: portalbasictheme.css
+  CheckSum: 442c41136057a8f97c7aac530c780e2e250deb4f65542656881ae6e52688996c
+  IsDeleted: false
 - RecordId: 6452d19b-04e4-f111-84e8-6045bd1ace1d
   DisplayName: Contrats-11.jpg
   CheckSum: d58df93d5bc698b66873e42e63ee5826bf43978c00a46428ffd265303524eff0
@@ -861,8 +869,8 @@ annotation:
 - RecordId: e56ba7d5-0ee4-f111-84e8-6045bd1ace1d
   DisplayName: GREY%20(1)
   CheckSum: f9d3ecce1b8f4b8ec4c4b6cd63852497988d30100a2edd3d2586317e0f155835
-  IsDeleted: false
+  IsDeleted: true
 - RecordId: eb6ba7d5-0ee4-f111-84e8-6045bd1ace1d
   DisplayName: portalbasictheme.css
   CheckSum: 5fc187159b47f223198f9a317878dba9574acb7fd8440c2ba46a2cbf6f619af1
-  IsDeleted: false
+  IsDeleted: true

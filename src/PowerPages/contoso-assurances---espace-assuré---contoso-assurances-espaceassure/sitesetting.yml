@@ -44,9 +44,6 @@
 - adx_name: Site/BootstrapV5Enabled
   adx_sitesettingid: 38f5d186-8806-45a1-9579-d0861470c843
   adx_value: true
-- adx_name: Forms/0dfab1b8-52b3-4e6d-ab24-cbbb540cdd76/EnableGenAIFormsAssistant
-  adx_sitesettingid: 3a755d0c-3aa5-4044-a493-23fe38847c06
-  adx_value: true
 - adx_name: Authentication/OpenIdConnect/AzureAD/Caption
   adx_sitesettingid: 3bdc3b65-eee3-f111-84e8-6045bd1ace1d
   adx_value: Microsoft Entra ID
